@@ -6,9 +6,19 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <AssemblyName>keelchart</AssemblyName>
-    <IsPackable>false</IsPackable>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>keelchart</ToolCommandName>
+    <PackageId>ValenceWorks.Keelchart.Cli</PackageId>
+    <Version>0.1.0-preview.1</Version>
+    <Description>Plan modular applications and review their logical connections with Keelchart.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <Authors>Valence Works</Authors>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://github.com/valence-works/keelchart</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/valence-works/keelchart</RepositoryUrl>
   </PropertyGroup>
   <ItemGroup>
+    <None Include="PACKAGE.md" Pack="true" PackagePath="README.md" />
     <ProjectReference Include="../Keelchart/Keelchart.csproj" />
   </ItemGroup>
 </Project>

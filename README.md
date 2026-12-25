@@ -26,6 +26,16 @@ dotnet "$cli" manifest "$pilot/application.json" "$pilot/build-evidence.json"
 
 The [shared persistence example](conformance/shared-persistence/README.md) models two consumers using one logical PostgreSQL connection. Its evidence is synthetic. A deployment needs a binding for the connection. For an integration with additional prerequisites, see [Essentials and Decisions](conformance/essentials-postgresql/README.md).
 
+## Install as a tool
+
+No version is published yet. Pack the tool from a clone and install it from that folder.
+
+```sh
+dotnet pack src/Keelchart.Cli -c Release -o artifacts
+dotnet tool install ValenceWorks.Keelchart.Cli --prerelease --tool-path .tools --source "$PWD/artifacts"
+.tools/keelchart requirements conformance/shared-persistence/application.json
+```
+
 ## Verify a change
 
 Run with Python 3.10 or later after building the solution.

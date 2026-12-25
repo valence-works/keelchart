@@ -6,8 +6,6 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <RootNamespace>ValenceWorks.Keelchart</RootNamespace>
     <AssemblyName>ValenceWorks.Keelchart</AssemblyName>
-    <Version>0.1.0-preview.1</Version>
-    <Description>ACS reference planner for pinned application compositions.</Description>
-    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <IsPackable>false</IsPackable>
   </PropertyGroup>
 </Project>

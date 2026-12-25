@@ -20,3 +20,21 @@ jobs:
       - run: python3 -B conformance/core-scheduling/verify.py
       - run: python3 -B conformance/core-scheduling/test_planner.py
       - run: python3 -B conformance/shared-persistence/test_requirements.py
+      - name: Pack, install and run the tool
+        run: |
+          set -euo pipefail
+          dotnet pack src/Keelchart.Cli -c Release --no-build -o "$RUNNER_TEMP/packages" -p:RepositoryCommit="$GITHUB_SHA"
+          printf '<configuration><packageSources><clear/><add key="build" value="%s/packages"/></packageSources></configuration>\n' \
+            "$RUNNER_TEMP" > "$RUNNER_TEMP/NuGet.Config"
+          version="$(dotnet msbuild src/Keelchart.Cli -getProperty:Version)"
+          dotnet tool install ValenceWorks.Keelchart.Cli --version "$version" \
+            --tool-path "$RUNNER_TEMP/tools" --configfile "$RUNNER_TEMP/NuGet.Config"
+          pilot=conformance/shared-persistence
+          "$RUNNER_TEMP/tools/keelchart" manifest "$pilot/application.json" "$pilot/build-evidence.json" > "$RUNNER_TEMP/manifest.json"
+          python3 -c 'import json,sys; a, b = (json.load(open(p)) for p in sys.argv[1:]); assert a == b' \
+            "$RUNNER_TEMP/manifest.json" "$pilot/application-requirements.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: keelchart-package
+          path: ${{ runner.temp }}/packages/*.nupkg
+          if-no-files-found: error
