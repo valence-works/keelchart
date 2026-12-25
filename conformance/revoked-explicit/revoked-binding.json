@@ -1,0 +1,78 @@
+{
+  "description": "Draft behavior vectors for authorized deployment reviews. Wire keys belong to the harness.",
+  "scope": "staging",
+  "requirement": {
+    "type": "relational",
+    "role": "rw"
+  },
+  "slots": [
+    "example.workflow/design#store",
+    "example.diagnostics/log#store",
+    "example.diagnostics/trace#store"
+  ],
+  "settings": {
+    "enabled": false,
+    "batch": 0,
+    "extension": {
+      "retain": true
+    }
+  },
+  "default": "primary",
+  "initialBindings": {
+    "example.diagnostics/log#store": "telemetry",
+    "example.diagnostics/trace#store": "telemetry"
+  },
+  "connections": [
+    "primary",
+    "telemetry"
+  ],
+  "native": {
+    "foundation": {
+      "provider": "PostgreSql",
+      "map": {
+        "example.workflow/design#store": "WorkflowsDesignEntityFrameworkCore",
+        "example.diagnostics/log#store": "DiagnosticsStructuredLogsEntityFrameworkCore",
+        "example.diagnostics/trace#store": "DiagnosticsOpenTelemetryEntityFrameworkCore"
+      }
+    },
+    "worker": {
+      "provider": "Sqlite",
+      "map": {
+        "example.workflow/design#store": "orders",
+        "example.diagnostics/log#store": "audit_log",
+        "example.diagnostics/trace#store": "audit_trace"
+      }
+    }
+  },
+  "steps": [
+    {
+      "action": "review",
+      "expect": [
+        "primary/default",
+        "telemetry/explicit",
+        "telemetry/explicit"
+      ]
+    },
+    {
+      "action": "revoke",
+      "connection": "telemetry",
+      "expect": [
+        "primary/default",
+        "revoked/explicit",
+        "revoked/explicit"
+      ]
+    },
+    {
+      "action": "reset",
+      "remove": [
+        "example.diagnostics/log#store",
+        "example.diagnostics/trace#store"
+      ],
+      "expect": [
+        "primary/default",
+        "primary/default",
+        "primary/default"
+      ]
+    }
+  ]
+}
