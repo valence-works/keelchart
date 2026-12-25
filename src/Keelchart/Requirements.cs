@@ -116,6 +116,18 @@ public static partial class KeelchartPlanner
         }
         if (edits.Count != 0)
             throw new PlanException("unknown-override", "An override targets an inactive or unknown slot.");
+
+        // A direct feature choice or a native dependency can activate a store without selecting its contribution.
+        var selected = composition.Contributions.ToHashSet(StringComparer.Ordinal);
+        foreach (var rule in rules.Rules.Where(r => !selected.Contains(r.Contribution)))
+        {
+            var target = composition.Targets.FirstOrDefault(t => t.Id == rule.Target);
+            var active = rule.Slots?.FirstOrDefault(m => target?.Closure.Any(f => f.Id == m.Feature) == true);
+            if (active != null)
+                throw new PlanException("unbound-participant",
+                    $"'{active.Feature}' on '{rule.Target}' needs a connection for '{rule.Contribution}/{active.Slot}'. " +
+                    $"Select a capability that includes {rule.Contribution}, or remove the feature that requires it.");
+        }
         if (requirements.Count == 0)
             throw new PlanException("empty-requirements", "Select at least one mapped connection requirement.");
 

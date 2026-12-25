@@ -128,6 +128,22 @@ class RequirementsTests(unittest.TestCase):
         self.change("mappings", lambda doc: doc["rules"][0]["slots"].clear())
         self.run_cli(error="missing-slot-mapping")
 
+    def test_active_store_without_its_contribution(self):
+        self.change("catalog", lambda doc: doc["capabilities"].append(
+            dict(id="example/workflows-base", title="Run workflows", contributions=["example/workflows"])))
+        intent = self.app["intent"]
+        intent["capabilities"] = ["example/workflows-base"]
+        self.assertEqual([r["consumer"] for r in self.run_cli()["plan"]["requirements"]], ["example/workflows"])
+        # DecisionEvaluation activates DecisionStore through a native dependency.
+        for feature in ("DecisionStore", "DecisionEvaluation"):
+            for capabilities in (["example/workflows-base"], []):
+                with self.subTest(feature=feature, capabilities=capabilities):
+                    intent["capabilities"] = capabilities
+                    intent["enable"] = [dict(target="server", feature=feature)]
+                    self.run_cli(error="unbound-participant")
+        intent["capabilities"] = ["example/purchase-approval"]
+        self.assertEqual(len(self.run_cli()["plan"]["requirements"]), 2)
+
     def test_malformed_input_and_tampered_pin(self):
         self.app["connections"][0]["password"] = "secret-canary"
         self.run_cli(error="invalid-input")
