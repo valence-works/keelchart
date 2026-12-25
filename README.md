@@ -2,7 +2,7 @@
 
 Keelchart is a .NET library and command-line planner for modular applications. Select capabilities on a preset and inspect which features, packages and settings each host needs. For applications with logical connections, review which consumers share a resource and which need a separate binding.
 
-Keelchart implements an experimental subset of the [Application Capability Specification draft](https://github.com/valence-works/application-capability-spec/blob/incubation/normative-draft/spec/draft.md). [Rivetline](https://github.com/valence-works/rivetline) can turn a reviewed composition into OCI images. The deployment system supplies actual endpoints and credentials.
+Keelchart implements an experimental subset of the [Application Capability Specification draft](https://github.com/valence-works/application-capability-spec/blob/main/spec/draft.md). [Rivetline](https://github.com/valence-works/rivetline) can turn a reviewed composition into OCI images. The deployment system supplies actual endpoints and credentials.
 
 ## Try it locally
 
@@ -46,6 +46,7 @@ Run with Python 3.10 or later after building the solution.
 python3 -B conformance/core-scheduling/verify.py
 python3 -B conformance/core-scheduling/test_planner.py
 python3 -B conformance/shared-persistence/test_requirements.py
+python3 -B conformance/revoked-explicit/test_revocation.py
 ```
 
 ## Status and license

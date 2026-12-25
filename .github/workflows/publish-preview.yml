@@ -19,6 +19,7 @@ jobs:
       - run: dotnet build Keelchart.slnx -c Release -p:ContinuousIntegrationBuild=true -p:RepositoryCommit="$GITHUB_SHA"
       - run: python3 -B conformance/core-scheduling/test_planner.py
       - run: python3 -B conformance/shared-persistence/test_requirements.py
+      - run: python3 -B conformance/revoked-explicit/test_revocation.py
       - name: Pack a preview version
         run: |
           set -euo pipefail
