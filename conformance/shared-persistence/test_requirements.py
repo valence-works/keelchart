@@ -128,12 +128,15 @@ class RequirementsTests(unittest.TestCase):
         self.change("mappings", lambda doc: doc["rules"][0]["slots"].clear())
         self.run_cli(error="missing-slot-mapping")
 
-    def test_active_store_without_its_contribution(self):
+    def select_workflows_only(self):
         self.change("catalog", lambda doc: doc["capabilities"].append(
             dict(id="example/workflows-base", title="Run workflows", contributions=["example/workflows"])))
-        intent = self.app["intent"]
-        intent["capabilities"] = ["example/workflows-base"]
+        self.app["intent"]["capabilities"] = ["example/workflows-base"]
         self.assertEqual([r["consumer"] for r in self.run_cli()["plan"]["requirements"]], ["example/workflows"])
+
+    def test_active_store_without_its_contribution(self):
+        self.select_workflows_only()
+        intent = self.app["intent"]
         # DecisionEvaluation activates DecisionStore through a native dependency.
         for feature in ("DecisionStore", "DecisionEvaluation"):
             for capabilities in (["example/workflows-base"], []):
@@ -141,8 +144,38 @@ class RequirementsTests(unittest.TestCase):
                     intent["capabilities"] = capabilities
                     intent["enable"] = [dict(target="server", feature=feature)]
                     self.run_cli(error="unbound-participant")
+        self.run_cli("manifest", "unbound-participant")
         intent["capabilities"] = ["example/purchase-approval"]
         self.assertEqual(len(self.run_cli()["plan"]["requirements"]), 2)
+        intent.update(capabilities=["example/workflows-base"], enable=[])
+        self.change("preset", lambda doc: doc["targets"][0]["enabled"].append("DecisionStore"))
+        self.run_cli(error="unbound-participant")
+
+    def test_active_store_on_another_target(self):
+        self.select_workflows_only()
+        self.change("preset", lambda doc: doc["targets"].append(dict(doc["targets"][0], id="worker")))
+        self.assertEqual(len(self.run_cli()["plan"]["requirements"]), 1)
+        # A binding on the server does not cover the same feature on the worker.
+        for feature in ("DecisionStore", "WorkflowStore"):
+            with self.subTest(feature=feature):
+                self.app["intent"]["enable"] = [dict(target="worker", feature=feature)]
+                self.run_cli(error="unbound-participant")
+
+    def test_mapping_for_an_unknown_target(self):
+        self.select_workflows_only()
+        self.change("mappings", lambda doc: doc["rules"][0].update(target="sever"))
+        self.app["intent"]["enable"] = [dict(target="server", feature="DecisionStore")]
+        self.run_cli(error="unbound-participant")
+
+    def test_store_already_bound_by_a_selected_contribution(self):
+        self.select_workflows_only()
+        self.change("mappings", lambda doc: doc["rules"][0]["slots"][0].update(feature="WorkflowStore", provider="sqlite"))
+        self.assertEqual([r["provider"] for r in self.run_cli()["plan"]["requirements"]], ["postgresql"])
+
+    def test_unselected_contribution_needs_its_slot_mapped(self):
+        self.select_workflows_only()
+        self.change("mappings", lambda doc: doc["rules"][0]["slots"].clear())
+        self.run_cli(error="missing-slot-mapping")
 
     def test_malformed_input_and_tampered_pin(self):
         self.app["connections"][0]["password"] = "secret-canary"
