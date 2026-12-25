@@ -75,12 +75,16 @@ class RevocationTests(unittest.TestCase):
         return result.stdout
 
     def assert_refused(self, code):
-        result = self.run_cli()
-        self.assertEqual((result.returncode, result.stdout), (2, b""), result.stderr)
-        error = json.loads(result.stderr)
-        self.assertEqual(error["code"], code)
-        # The planner stops at the first slot it refuses. It must be one that was explicitly assigned.
-        self.assertTrue(any(key.replace("#", "/") in error["message"] for key in FIXTURE["initialBindings"]), error)
+        overrides = self.app["overrides"]
+        # The planner stops at the first slot it refuses, so also try each assignment on its own.
+        for kept in [overrides, *([o] for o in overrides)]:
+            self.app["overrides"] = kept
+            result = self.run_cli()
+            self.assertEqual((result.returncode, result.stdout), (2, b""), result.stderr)
+            error = json.loads(result.stderr)
+            self.assertEqual(error["code"], code)
+            self.assertTrue(any(f"'{o['consumer']}/{o['slot']}'" in error["message"] for o in kept), error)
+        self.app["overrides"] = overrides
 
     def test_revoked_connection_never_falls_back_until_reset(self):
         review, revoke, reset = FIXTURE["steps"]
