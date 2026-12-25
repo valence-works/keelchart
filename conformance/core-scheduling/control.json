@@ -1,0 +1,805 @@
+{
+  "stock": {
+    "recipe": "f67800c45021bca8cf343ff2d955b31e9338728273aff09ce412871155da9901",
+    "lock": "fd7b34c51782d5a5c5f1dfe459d7bcaba970d9f2a72ecedbb42d2fd2c128f8a0",
+    "receipt": "d0ec583bd6d3498ddba0d9d3841ac3bfab6e89a8ad32f406a7d8d596da8c552d",
+    "targets": {
+      "server": {
+        "host": "pilot.elsa/core-server",
+        "packageSource": "app/profile-packages",
+        "platform": "linux/arm64",
+        "baseImage": "elsaworkflows/elsa-foundation-host@sha256:bf3046ec1d91381f805122a465610f6e4c79afce51b53d7ec4a7c756cb7da49e",
+        "contextSha256": "sha256:56b6551f2e9ec733254a7db133e04b6cf005a150e7c3369952250b60df6a32ce",
+        "packageCount": 157,
+        "inventorySha256": "d9e8badbf53dfff7d5df066ca0f378240bd94fb72c538fe3a52b78387828d79a",
+        "enabled": [
+          "ActivitiesControlFlow",
+          "ActivitiesDesignApi",
+          "ActivitiesDesignEntityFrameworkCore",
+          "ActivitiesDesignReconciliation",
+          "ActivitiesFlowchart",
+          "ActivitiesGraphDesign",
+          "ActivitiesGraphRuntimeHosting",
+          "ActivitiesPrimitives",
+          "ActivitiesRuntimeHosting",
+          "ActivitiesScripting",
+          "ActivitiesSequence",
+          "ApiCapabilities",
+          "ClrActivityReconciliation",
+          "Events",
+          "Expressions",
+          "ExpressionsApi",
+          "FileSystemDistributedLocking",
+          "FoundationIdentityAbstractions",
+          "FoundationIdentityApi",
+          "FoundationIdentityAspNetCoreIdentity",
+          "FoundationIdentityAspNetCoreIdentityEntityFrameworkCore",
+          "FoundationIdentityOpenIddict",
+          "IdentityIamEntityFrameworkCore",
+          "JavaScriptActivities",
+          "JavaScriptEndpoints",
+          "JavaScriptExpressions",
+          "JavaScriptJintEngine",
+          "JavaScriptWorkflowsDesign",
+          "Mediator",
+          "MemoryCache",
+          "Primitives",
+          "Serialization",
+          "Tasks",
+          "WorkflowDesignValidations",
+          "WorkflowsDesignApi",
+          "WorkflowsDesignEntityFrameworkCore",
+          "WorkflowsPublishing",
+          "WorkflowsPublishingApi",
+          "WorkflowsPublishingEntityFrameworkCore",
+          "WorkflowsRuntimeArtifactsEntityFrameworkCorePersistence",
+          "WorkflowsRuntimeKernelOptionalHttpHosting",
+          "WorkflowsRuntimePublicationEntityFrameworkCorePersistence",
+          "WorkflowsRuntimeTestScopeEntityFrameworkCorePersistence"
+        ],
+        "disabled": [
+          "PreparedStandaloneScheduleTriggers",
+          "StandaloneEventTriggerAuthoring",
+          "StandaloneHttpTriggerAuthoring",
+          "StandaloneScheduleTriggerAuthoring",
+          "StandaloneTriggersApi"
+        ],
+        "closure": [
+          "ActivitiesControlFlow",
+          "ActivitiesDesignApi",
+          "ActivitiesDesignEntityFrameworkCore",
+          "ActivitiesDesignReconciliation",
+          "ActivitiesFlowchart",
+          "ActivitiesGraphDesign",
+          "ActivitiesGraphRuntimeHosting",
+          "ActivitiesPrimitives",
+          "ActivitiesRuntimeHosting",
+          "ActivitiesScripting",
+          "ActivitiesSequence",
+          "ApiCapabilities",
+          "ClrActivityReconciliation",
+          "Events",
+          "Expressions",
+          "ExpressionsApi",
+          "FileSystemDistributedLocking",
+          "FoundationIdentityAbstractions",
+          "FoundationIdentityApi",
+          "FoundationIdentityAspNetCoreIdentity",
+          "FoundationIdentityAspNetCoreIdentityEntityFrameworkCore",
+          "FoundationIdentityOpenIddict",
+          "IdentityIamEntityFrameworkCore",
+          "JavaScriptActivities",
+          "JavaScriptEndpoints",
+          "JavaScriptExpressions",
+          "JavaScriptJintEngine",
+          "JavaScriptWorkflowsDesign",
+          "Mediator",
+          "MemoryCache",
+          "Primitives",
+          "Serialization",
+          "Tasks",
+          "WorkflowDesignValidations",
+          "WorkflowsDesignApi",
+          "WorkflowsDesignEntityFrameworkCore",
+          "WorkflowsPublishing",
+          "WorkflowsPublishingApi",
+          "WorkflowsPublishingEntityFrameworkCore",
+          "WorkflowsRuntimeArtifactsEntityFrameworkCorePersistence",
+          "WorkflowsRuntimeKernel",
+          "WorkflowsRuntimeKernelOptionalHttpHosting",
+          "WorkflowsRuntimeKernelRetainedApi",
+          "WorkflowsRuntimePublicationEntityFrameworkCorePersistence",
+          "WorkflowsRuntimeTestScopeEntityFrameworkCorePersistence"
+        ],
+        "descriptorsSha256": "01dc3d2dcd6870996810245c523bd77bcd734876719eb3b2fea5db19de688bd3",
+        "manifest": "sha256:2264e4923ae44e8a47c7f85c0d12a174e991c4e25c752fc8b7d7224ebdaaf9ab"
+      },
+      "studio": {
+        "host": "pilot.elsa/core-studio",
+        "packageSource": "profile/packages",
+        "platform": "linux/arm64",
+        "baseImage": "elsaworkflows/elsa-studio-foundation@sha256:fcb97a19c8a90dbc9cfdcfb3ba27056195920ac476e9f4ba740008fa14cf4280",
+        "contextSha256": "sha256:d8ba0ab87bb48fd7b0133eeeeb4541ef15edbcd7c3283139b798e3ee54f3f392",
+        "packageCount": 2,
+        "inventorySha256": "83722b2c6e670de6288e3f5de2558931847c8f9b9f2a2c6a3807bdd13c9f4681",
+        "enabled": [
+          "BackendsStudio",
+          "FeatureManagement",
+          "JavaScriptExpressionEditorStudio",
+          "StudioApi",
+          "ThemeManagement",
+          "ThemePicker",
+          "ThemeStoreCore",
+          "WorkflowsStudio"
+        ],
+        "disabled": [],
+        "closure": [
+          "BackendsStudio",
+          "FeatureManagement",
+          "JavaScriptExpressionEditorStudio",
+          "StudioApi",
+          "ThemeManagement",
+          "ThemePicker",
+          "ThemeStoreCore",
+          "WorkflowsStudio"
+        ],
+        "descriptorsSha256": "50cd4df1f7ea6519a517b3d1dd8badc677fd11645478e05ffda770adb836cd84",
+        "manifest": "sha256:ca40211b7a3beed2b56c163fd8fa1cd31e5185273f1c9ac3928d8c925f48fff8"
+      }
+    }
+  },
+  "scheduled": {
+    "recipe": "b6fa74765335f5679c768373a8b05224d3c6591d365c85aa486ae56cde109e57",
+    "lock": "b54a53bed9bb297e7f804fc80b9459ab058c81962355f2b5a4f93b9a81b0e2f4",
+    "receipt": "ab462e290ed0bee32f2456962f35e42c27bfe5b80415e302aaee6c22e0821699",
+    "targets": {
+      "server": {
+        "host": "pilot.elsa/core-server",
+        "packageSource": "app/profile-packages",
+        "platform": "linux/arm64",
+        "baseImage": "elsaworkflows/elsa-foundation-host@sha256:bf3046ec1d91381f805122a465610f6e4c79afce51b53d7ec4a7c756cb7da49e",
+        "contextSha256": "sha256:3129cd725b0571b43ed9fcaae32256d073f27568a709e476868dff0be2ebd9bf",
+        "packageCount": 158,
+        "inventorySha256": "3e6ddfa2353b3448bd853c64d8bc7726393cdcef59953d1e445753f66d9944cf",
+        "enabled": [
+          "ActivitiesControlFlow",
+          "ActivitiesDesignApi",
+          "ActivitiesDesignEntityFrameworkCore",
+          "ActivitiesDesignReconciliation",
+          "ActivitiesFlowchart",
+          "ActivitiesGraphDesign",
+          "ActivitiesGraphRuntimeHosting",
+          "ActivitiesPrimitives",
+          "ActivitiesRuntimeHosting",
+          "ActivitiesScripting",
+          "ActivitiesSequence",
+          "ApiCapabilities",
+          "ClrActivityReconciliation",
+          "Events",
+          "Expressions",
+          "ExpressionsApi",
+          "FileSystemDistributedLocking",
+          "FoundationIdentityAbstractions",
+          "FoundationIdentityApi",
+          "FoundationIdentityAspNetCoreIdentity",
+          "FoundationIdentityAspNetCoreIdentityEntityFrameworkCore",
+          "FoundationIdentityOpenIddict",
+          "IdentityIamEntityFrameworkCore",
+          "JavaScriptActivities",
+          "JavaScriptEndpoints",
+          "JavaScriptExpressions",
+          "JavaScriptJintEngine",
+          "JavaScriptWorkflowsDesign",
+          "KernelActivitiesScheduling",
+          "Mediator",
+          "MemoryCache",
+          "PreparedStandaloneScheduleTriggers",
+          "Primitives",
+          "Serialization",
+          "StandaloneScheduleTriggerAuthoring",
+          "StandaloneTriggersApi",
+          "Tasks",
+          "WorkflowDesignValidations",
+          "WorkflowsDesignApi",
+          "WorkflowsDesignEntityFrameworkCore",
+          "WorkflowsPublishing",
+          "WorkflowsPublishingApi",
+          "WorkflowsPublishingEntityFrameworkCore",
+          "WorkflowsRuntimeArtifactsEntityFrameworkCorePersistence",
+          "WorkflowsRuntimeKernelOptionalHttpHosting",
+          "WorkflowsRuntimePublicationEntityFrameworkCorePersistence",
+          "WorkflowsRuntimeTestScopeEntityFrameworkCorePersistence"
+        ],
+        "disabled": [
+          "StandaloneEventTriggerAuthoring",
+          "StandaloneHttpTriggerAuthoring"
+        ],
+        "closure": [
+          "ActivitiesControlFlow",
+          "ActivitiesDesignApi",
+          "ActivitiesDesignEntityFrameworkCore",
+          "ActivitiesDesignReconciliation",
+          "ActivitiesFlowchart",
+          "ActivitiesGraphDesign",
+          "ActivitiesGraphRuntimeHosting",
+          "ActivitiesPrimitives",
+          "ActivitiesRuntimeHosting",
+          "ActivitiesScripting",
+          "ActivitiesSequence",
+          "ApiCapabilities",
+          "ClrActivityReconciliation",
+          "Events",
+          "Expressions",
+          "ExpressionsApi",
+          "FileSystemDistributedLocking",
+          "FoundationIdentityAbstractions",
+          "FoundationIdentityApi",
+          "FoundationIdentityAspNetCoreIdentity",
+          "FoundationIdentityAspNetCoreIdentityEntityFrameworkCore",
+          "FoundationIdentityOpenIddict",
+          "IdentityIamEntityFrameworkCore",
+          "JavaScriptActivities",
+          "JavaScriptEndpoints",
+          "JavaScriptExpressions",
+          "JavaScriptJintEngine",
+          "JavaScriptWorkflowsDesign",
+          "KernelActivitiesScheduling",
+          "Mediator",
+          "MemoryCache",
+          "PreparedStandaloneScheduleTriggers",
+          "Primitives",
+          "Serialization",
+          "StandaloneScheduleTriggerAuthoring",
+          "StandaloneTriggersApi",
+          "Tasks",
+          "WorkflowDesignValidations",
+          "WorkflowsDesignApi",
+          "WorkflowsDesignEntityFrameworkCore",
+          "WorkflowsPublishing",
+          "WorkflowsPublishingApi",
+          "WorkflowsPublishingEntityFrameworkCore",
+          "WorkflowsRuntimeArtifactsEntityFrameworkCorePersistence",
+          "WorkflowsRuntimeKernel",
+          "WorkflowsRuntimeKernelOptionalHttpHosting",
+          "WorkflowsRuntimeKernelRetainedApi",
+          "WorkflowsRuntimePreparedStandaloneEntityFrameworkCorePersistence",
+          "WorkflowsRuntimePreparedStandaloneRecurringTriggers",
+          "WorkflowsRuntimePreparedStandaloneSourcePump",
+          "WorkflowsRuntimePublicationEntityFrameworkCorePersistence",
+          "WorkflowsRuntimeScheduleCalculation",
+          "WorkflowsRuntimeTestScopeEntityFrameworkCorePersistence"
+        ],
+        "descriptorsSha256": "460033fb47626706ccac405c82d7bd3dadecaa7e13938ecf9ad94dba0f9c0be2",
+        "manifest": "sha256:8b15efbb2464356c7b6e51fbe88956054244451e2548ab698e26272d979b2f97"
+      },
+      "studio": {
+        "host": "pilot.elsa/core-studio",
+        "packageSource": "profile/packages",
+        "platform": "linux/arm64",
+        "baseImage": "elsaworkflows/elsa-studio-foundation@sha256:fcb97a19c8a90dbc9cfdcfb3ba27056195920ac476e9f4ba740008fa14cf4280",
+        "contextSha256": "sha256:d8ba0ab87bb48fd7b0133eeeeb4541ef15edbcd7c3283139b798e3ee54f3f392",
+        "packageCount": 2,
+        "inventorySha256": "83722b2c6e670de6288e3f5de2558931847c8f9b9f2a2c6a3807bdd13c9f4681",
+        "enabled": [
+          "BackendsStudio",
+          "FeatureManagement",
+          "JavaScriptExpressionEditorStudio",
+          "StudioApi",
+          "ThemeManagement",
+          "ThemePicker",
+          "ThemeStoreCore",
+          "WorkflowsStudio"
+        ],
+        "disabled": [],
+        "closure": [
+          "BackendsStudio",
+          "FeatureManagement",
+          "JavaScriptExpressionEditorStudio",
+          "StudioApi",
+          "ThemeManagement",
+          "ThemePicker",
+          "ThemeStoreCore",
+          "WorkflowsStudio"
+        ],
+        "descriptorsSha256": "50cd4df1f7ea6519a517b3d1dd8badc677fd11645478e05ffda770adb836cd84",
+        "manifest": "sha256:ca40211b7a3beed2b56c163fd8fa1cd31e5185273f1c9ac3928d8c925f48fff8"
+      }
+    }
+  },
+  "stockFiles": {
+    "server": {
+      ".": [
+        493,
+        null
+      ],
+      "app": [
+        493,
+        null
+      ],
+      "Dockerfile": [
+        420,
+        "ce748f4511b595e232518de2e9d05f61a4267b6b83195d25f211c1cd572e975a"
+      ],
+      "shells.json": [
+        420,
+        "49c5d342d2bc951227304963f7bc12e28abdbe22cfe62803b6be16f25f9371e7"
+      ],
+      "foundation-base.sha256": [
+        420,
+        "56c0668f6a2db48e88a704516e568fde20895f3a6788faf13654a023db60a425"
+      ],
+      "app/profile-desired.json": [
+        420,
+        "2be4383ad1ae0d5ed20be58e1c6661bbe7b6f2b3dd3e9e81fd162928bb21a43b"
+      ],
+      "app/nuplane.lock.json": [
+        420,
+        "3cd46978d4c32a6218d402a9ac1ce76d77f2c21555e7cbbd1b31793e4e8cf427"
+      ],
+      "app/appsettings.json": [
+        420,
+        "bad96bae76ec845562405e49f9945f308867b9c30e40414fe0fda305771020f7"
+      ],
+      "app/profile-activities": [
+        493,
+        null
+      ],
+      "app/profile-activities/Elsa.Activities.Contracts.dll": [
+        420,
+        "a4b6234438846224dbffe98f08abf0746ae3443c3424dab62ed679bac6c25566"
+      ],
+      "app/profile-activities/Elsa.Activities.Scripting.dll": [
+        420,
+        "55e31b4f1781ad794afb5646a93a9b7e34cf205815d058dd41b4f18a612415a2"
+      ],
+      "app/profile-activities/Kernel.Runtime.dll": [
+        420,
+        "f98d5cabf96dedc2e94bd680cb4ec5e7f1d4743b7d005638d6460463585727a9"
+      ],
+      "app/profile-activities/Elsa.Foundation.Identity.OpenIddict.dll": [
+        420,
+        "cbe98ab3903a57b0b1118bb3a82eadba36dbae2434842cff238484d7591bc4d7"
+      ],
+      "app/profile-activities/Elsa.Activities.Graph.Runtime.dll": [
+        420,
+        "61fb9a5f64839eeb79cad95dbd0a7b81af075ee4a60a53db75f128060fcf88ba"
+      ],
+      "app/profile-activities/Elsa.Tasks.Schedules.dll": [
+        420,
+        "4c90ed372932bc1896a63080fee3063be4cbd61d5afd0ca20631666e6fef9b09"
+      ],
+      "app/profile-activities/Elsa.Activities.Sequence.dll": [
+        420,
+        "dcc19e67459ffc2b5a89b9b465ada3772755dbd6007e538749b071fa621b2e39"
+      ],
+      "app/profile-activities/Kernel.Foundation.Sqlite.dll": [
+        420,
+        "83c843544b0c2219d296a70067796212cdbd748b1327824e5c2c5ef90da890fd"
+      ],
+      "app/profile-activities/Elsa.Activities.Design.Reconciliation.Clr.dll": [
+        420,
+        "ec4bfc01e0d51b94bd7019596a36676620eeabf40166358415365a2bb455eccc"
+      ],
+      "app/profile-activities/Elsa.Locking.FileSystem.dll": [
+        420,
+        "347935a244653a248e3aff29f915b051b32d6a1c9f83f241bf0288797205ab9f"
+      ],
+      "app/profile-activities/Elsa.Workflows.Design.Api.dll": [
+        420,
+        "9f2c8a961598c0081dfb578bf5968b3b37a673fc46f4d6e938a2c2ad364dcaba"
+      ],
+      "app/profile-activities/Elsa.Events.dll": [
+        420,
+        "618d0553af1e19b797e7dedac38bc3aa5af9949f8bf9c798b827dc51bbae4c5e"
+      ],
+      "app/profile-activities/Elsa.Expressions.JavaScript.Rendering.Core.dll": [
+        420,
+        "f946fc377a9368e8cc54ef9178b763339292385535dd7585b5dc91380e4821fe"
+      ],
+      "app/profile-activities/Elsa.Workflows.Design.Core.dll": [
+        420,
+        "607474d59bfdd9d2e69dd7834433e5fbcb2ad1df2028e177f45a6c789bdedb36"
+      ],
+      "app/profile-activities/Elsa.Expressions.JavaScript.dll": [
+        420,
+        "43a5ebb0a4d4d0922132df1643f14ab00de31baf4ac09c73fd322ebd9a7c6e03"
+      ],
+      "app/profile-activities/Elsa.Primitives.Hosting.dll": [
+        420,
+        "f0d7d5d98c10dec4f91ee94345182a47990d72a9af11b32b97b35ca978a69e4b"
+      ],
+      "app/profile-activities/Elsa.Workflows.Design.Persistence.Core.dll": [
+        420,
+        "8cf3b8f815d0b5637a0dd85f0738c94d729a1b7ea3aba6b441803c42aa99be5e"
+      ],
+      "app/profile-activities/Elsa.Workflows.Publishing.dll": [
+        420,
+        "cc99907b4b775d8e4480121e95326e65f960a737813cca4b6377c75daae32ce8"
+      ],
+      "app/profile-activities/Elsa.Tasks.dll": [
+        420,
+        "86fdf3d489720249371f53291af9eba2cbe77572fac3e57e2aaea4ff6ab03c91"
+      ],
+      "app/profile-activities/Elsa.Workflows.Publishing.Core.dll": [
+        420,
+        "63e03cc7a6ae28f050e5c238985839c8440ce0d78ae7d68f2b28bc884c7b27c4"
+      ],
+      "app/profile-activities/Elsa.Workflows.Design.Validations.dll": [
+        420,
+        "d90c41d9ea93472007e1ba1d99d3ed0d584a28a615f1d984329f023141ea3cbe"
+      ],
+      "app/profile-activities/Elsa.Workflows.Design.Persistence.EntityFrameworkCore.dll": [
+        420,
+        "760571e691b2314c20525916eec37743d86a1d03f3db9fe76c9e386fe091d6e9"
+      ],
+      "app/profile-activities/Elsa.Workflows.Runtime.KernelHosting.dll": [
+        420,
+        "e003d75b9eeefe35dd2ab460181f1c4078ddfc5e230d70ba99a7c23bff4efbc6"
+      ],
+      "app/profile-activities/Elsa.Mediator.dll": [
+        420,
+        "27a16056ded428a3bf07d06591706e88489554239d40a634d1f9a80005a29b68"
+      ],
+      "app/profile-activities/Elsa.Workflows.Runtime.Api.Http.dll": [
+        420,
+        "c6d718173aee90deae35e96ca30a36122f3a9e341c68edca9e89496b65af9fe6"
+      ],
+      "app/profile-activities/Elsa.Foundation.Identity.AspNetCoreIdentity.dll": [
+        420,
+        "153587c5bdb35471e5efd339850aebfb36a8a04c39777406b625210ce82fd0fa"
+      ],
+      "app/profile-activities/Elsa.Api.Capabilities.dll": [
+        420,
+        "fd5c47fa37240f52785e6f5e319014fadd0fff5a0865b8cb9c69983043cf91ff"
+      ],
+      "app/profile-activities/Elsa.Workflows.Runtime.Publications.dll": [
+        420,
+        "7241e08f4c5e3c730b19b09e8b6bbe443608efff0de3d829fe31ee48dc03fd7c"
+      ],
+      "app/profile-activities/Elsa.Workflows.Design.Validations.Core.dll": [
+        420,
+        "a4abd7ed1ec16d38a53a9f51ed56bf8e840ce34854b9559480a25af4e68a52cf"
+      ],
+      "app/profile-activities/Elsa.Workflows.Runtime.Persistence.Schema.EntityFrameworkCore.dll": [
+        420,
+        "1713a5522dcc887f5a2c32964307005a1ceac52b1ada3e7dcff436c13347c2e0"
+      ],
+      "app/profile-activities/Kernel.Foundation.Postgres.dll": [
+        420,
+        "7ebb9b8e5e5dc9aa9638537eaa204a22a8b75b3530291c01ee49ded4c46f961b"
+      ],
+      "app/profile-activities/Elsa.Events.Strategies.dll": [
+        420,
+        "49140d588ef06464de76a228f3789485a060696c24f2afe9430e045b9ea92542"
+      ],
+      "app/profile-activities/Elsa.Workflows.Design.JavaScript.dll": [
+        420,
+        "22a4e4521c0af2ae3dca4dcc9c8e8755212dff1ffebe4defd78ce1e67232308c"
+      ],
+      "app/profile-activities/Elsa.Workflows.Runtime.Persistence.Standalone.EntityFrameworkCore.dll": [
+        420,
+        "e041141b628770291f0416391f6e9759decab197e8fee0c59bde26893f40d020"
+      ],
+      "app/profile-activities/Elsa.Foundation.Identity.Persistence.EntityFrameworkCore.dll": [
+        420,
+        "534405a3cb5c76b521a269cfcc702cf9b25f7247e0f67de184751a06e7920212"
+      ],
+      "app/profile-activities/Elsa.Activities.Flowchart.dll": [
+        420,
+        "59d4a11517128de6b0bc8f00b7aebcc5484aaaf73a78b8402146ec9c0f8d22cf"
+      ],
+      "app/profile-activities/Elsa.Activities.Design.Core.dll": [
+        420,
+        "663d1c31ff2310007fe517c91edcc2a2907729599cc0bc714081d7fc10496939"
+      ],
+      "app/profile-activities/Kernel.Native.Activities.dll": [
+        420,
+        "b532dbb70a2fe9894b4248ab38b82de062698c85cea516c1669fae511b920867"
+      ],
+      "app/profile-activities/Elsa.Activities.Design.Persistence.EntityFrameworkCore.dll": [
+        420,
+        "c65d8bb85f0bb33bc4acb4421bb77325615c2cb7fd583100c2524076a2c2de57"
+      ],
+      "app/profile-activities/Elsa.Serialization.SystemText.dll": [
+        420,
+        "e6c8c7c01a61cd7add5230c33539a6e93f0e3d2482f4f2c7e24562989bf259f2"
+      ],
+      "app/profile-activities/Elsa.ActorFoundation.Contracts.dll": [
+        420,
+        "18a513e64ad6748d23b9401873b95ca1a0d8bec156c012c671928b8d20b354de"
+      ],
+      "app/profile-activities/Elsa.Activities.ControlFlow.dll": [
+        420,
+        "d2f434e6f5f7aa5add000e15dcb062963f0948814b852fa86aa05576277a8f34"
+      ],
+      "app/profile-activities/Elsa.Workflows.Publishing.Api.dll": [
+        420,
+        "bd5d4233604bb4d5d4787e3f4098bf3b3bc6902007d477fcb8c4fa08be823b9c"
+      ],
+      "app/profile-activities/Elsa.Activities.Primitives.dll": [
+        420,
+        "3071d9d1d2f4f0e572a1fcc8090874a65d7e3f0b15947bba42cab738408169f0"
+      ],
+      "app/profile-activities/Elsa.ActorFoundation.Model.Contracts.dll": [
+        420,
+        "5223a0102fe4aa60ed2dc114f5b42fe877ec2772eb066b42b1501e4408079b68"
+      ],
+      "app/profile-activities/Elsa.Caching.Memory.dll": [
+        420,
+        "ceef34da3f4b688919807cf9987cb713d43e7def700cc63306ec07e79b2c0a4d"
+      ],
+      "app/profile-activities/Elsa.Foundation.Identity.OpenIddict.Behavior.dll": [
+        420,
+        "0bf07fa61cb6c33e3a75c87a9ad04ef27d39dd2dee35c65861b1c5cc21e42f27"
+      ],
+      "app/profile-activities/Elsa.Api.AspNetCore.dll": [
+        420,
+        "4fb22c95b0305b95dd227986987ba20ce2e0ea2d7c83bd764af3becde8901ba4"
+      ],
+      "app/profile-activities/Elsa.Workflows.Publishing.Releases.Runtime.Core.dll": [
+        420,
+        "3bc33c68d49886ccd538b954569ad487956ca9f063869350d0c6c8082651eb9d"
+      ],
+      "app/profile-activities/Elsa.Activities.Runtime.Hosting.dll": [
+        420,
+        "8c1ca0435db8d57d42c79dfbb84e694a2dde54b0fdc7c07e49539a5cafdead7e"
+      ],
+      "app/profile-activities/Elsa.Expressions.JavaScript.Core.dll": [
+        420,
+        "90756ce8900ae733fe9f4babe0cad6cb6d952ed615fe5393e3df7b5c02d44ff4"
+      ],
+      "app/profile-activities/Elsa.Workflows.Runtime.JavaScript.dll": [
+        420,
+        "d16f2fd72efc0f8b3957f4a8e2f4b686e4e3d4c445f3f040c538b2cfb230a4dc"
+      ],
+      "app/profile-activities/Elsa.Workflows.Runtime.Core.dll": [
+        420,
+        "f56f153dc6bfbe4fded787f278fb3aaf744173d280563ec207fea39aebcc2c75"
+      ],
+      "app/profile-activities/Elsa.ActorFoundation.Hosting.dll": [
+        420,
+        "9615790f84fb5bfcdbc57edba69d181ca6651d982142671af9000b17c749c258"
+      ],
+      "app/profile-activities/Elsa.Activities.Design.Api.dll": [
+        420,
+        "3f0c26fff4a22cd9a87f961a2b620577bf952ac869651110fa4ce2a0a1c5bef1"
+      ],
+      "app/profile-activities/Elsa.Foundation.Identity.AspNetCoreIdentity.EntityFrameworkCore.dll": [
+        420,
+        "c2eaf91e8f2db23314b21a42bc368b0546b1417f0ba0d9ddc6aa80c0650b1fa4"
+      ],
+      "app/profile-activities/Kernel.EntityFramework.dll": [
+        420,
+        "71639f67f848de4c07352d3e372cbeeef8c571298ce4a3f5aa89d47cc9f7ae7a"
+      ],
+      "app/profile-activities/Elsa.Workflows.Publishing.Persistence.EntityFrameworkCore.dll": [
+        420,
+        "fc94819774eb203dcdd3592991331f9bee636c3759fcaaf2491ca11336b55b40"
+      ],
+      "app/profile-activities/Elsa.Workflows.Runtime.Persistence.dll": [
+        420,
+        "b8d9688541725e02562d9195640b6a4997f5ba1dd9ac80c7b224a8e40cd8141b"
+      ],
+      "app/profile-activities/Elsa.Expressions.dll": [
+        420,
+        "da450d7a1cdd170f26b659f29ba71354a55c9ecfd4db35cd05543ac0d4bc6386"
+      ],
+      "app/profile-activities/Elsa.Foundation.Identity.Api.dll": [
+        420,
+        "0706e3f0717e09b9571d635d66846d83a224caec408eced555535738b0f6d9fe"
+      ],
+      "app/profile-activities/Elsa.Workflows.Runtime.KernelApi.dll": [
+        420,
+        "362a5e69770de6f5179ae7ca9d69d4e5c7e6921d39a5d4f4b400a61d43233915"
+      ],
+      "app/profile-activities/Elsa.Activities.Graph.Design.dll": [
+        420,
+        "ea1e5f1ef167f591a0889df84999c867d3e01b262b6884493070d536583523bf"
+      ],
+      "app/profile-activities/Elsa.Workflows.Runtime.KernelHost.dll": [
+        420,
+        "b6c27cf5f4a3e3ca4df93d8aee22b0cfa552b499877b2af421b889f11f6270a4"
+      ],
+      "app/profile-activities/Elsa.Foundation.Identity.dll": [
+        420,
+        "44bc42a4047dee0ff972e3b47cd9fde775d7041c29039f263d65a2b11ed09340"
+      ],
+      "app/profile-activities/Elsa.Activities.Design.Reconciliation.dll": [
+        420,
+        "41e984a0ec26b5585ac4fc5398192fb706a2dfabb1a8026e03584c97bc836607"
+      ],
+      "app/profile-activities/Kernel.WorkflowActor.dll": [
+        420,
+        "92502ef1d2f4a5dc7a9f821d2f23b579338d8f0b72714f15d0dacee3eb2fab8d"
+      ],
+      "app/profile-activities/Elsa.Expressions.JavaScript.Jint.dll": [
+        420,
+        "18163f70f259f9d6a3da256c073d43c29dbd0dd6b7a51b0eef21b0a5a27e9010"
+      ],
+      "app/profile-activities/Elsa.Activities.Design.Persistence.Core.dll": [
+        420,
+        "2c18b4cfa2e1cfa08f6d69a1df0e481703b328aabd807a6add1266c8ea6009d4"
+      ],
+      "app/profile-activities/Elsa.Workflows.Runtime.Api.StandaloneTriggers.dll": [
+        420,
+        "0c4f8789d1fb70dd7a1d57c1ec3d6d7ac86ea29acaf9f4f1f99a4afe42d7d2c1"
+      ],
+      "app/profile-activities/Elsa.Workflows.Publishing.Releases.Core.dll": [
+        420,
+        "b891354b100550cb8b12c300cf8ba557f8255ba3d765f4622d2079529c53a62e"
+      ],
+      "app/profile-activities/Elsa.Workflows.Runtime.Persistence.Artifacts.EntityFrameworkCore.dll": [
+        420,
+        "7985212e9d8166ad8587a1498fd6974a7af6da2fcaaea4717fbf50d075cb3114"
+      ],
+      "app/profile-activities/Kernel.Native.dll": [
+        420,
+        "b76cda4e2a992943e220c92ae06dd43378c2ef7fcdb725e68d34aa428cab4ad9"
+      ],
+      "app/profile-activities/Kernel.Graph.dll": [
+        420,
+        "8053127166043834c76acddb6cb1262ce791c568f4274fffea4b953a8af540a3"
+      ],
+      "app/profile-activities/Elsa.Activities.Runtime.Core.dll": [
+        420,
+        "a1aaa47786ce4ecfb067049c234b0ffcd50c964e750106ca803463a4af6830f7"
+      ],
+      "app/profile-activities/Kernel.Runtime.Hosting.dll": [
+        420,
+        "bd7fa86b3a736e96a9098f304ea554cc8870e301ad2577697a733f96fb9aeb6a"
+      ],
+      "app/profile-activities/Elsa.Expressions.Api.dll": [
+        420,
+        "3f0ea531d6377f417bce60a74e61d27245ad93e8d43531b3e078daa836bfd5a9"
+      ],
+      "app/profile-activities/Elsa.Workflows.Runtime.Inspection.Core.dll": [
+        420,
+        "129ae4b5ba32567efd1fecbb2b9c69792809e12195adeff6d884eb9f23c37202"
+      ],
+      "app/profile-activities/Kernel.Durable.dll": [
+        420,
+        "70c13f2fb9a3f8ebf15e0ad50290d197e6ae33c45cfa7b9dd1306e08119f20ec"
+      ],
+      "app/profile-activities/Elsa.Api.Capabilities.Core.dll": [
+        420,
+        "28cbcdfb0d8aaa341f94a0077409aea89f08f4da3e0a0b0e5edaf2d0ddfd8788"
+      ],
+      "app/profile-activities/Elsa.Workflows.Runtime.KernelInProcessHosting.dll": [
+        420,
+        "1bcd04bd8d10954a999e9af13bb9bb47d5b16655dc18552c714e3f657f6228ad"
+      ],
+      "app/profile-activities/Elsa.Workflows.Runtime.PreparedSchedules.dll": [
+        420,
+        "fbebbae9ae2e008f55a2541eda41a49f8cb359b95062de9a89c780e926db9959"
+      ],
+      "app/profile-activities/Elsa.Workflows.Publishing.Releases.Capture.Core.dll": [
+        420,
+        "ff793f3cd768a4a48f2d94b53c6662d50b90d0dc258ba30c0c6e5bedd10071e9"
+      ]
+    },
+    "studio": {
+      ".": [
+        493,
+        null
+      ],
+      "nuplane-management.json": [
+        420,
+        "0d6c1f3e26672aacdf939788d8b3195f89e8633a88d2db6177ffcb4c7d6ba912"
+      ],
+      "Dockerfile": [
+        420,
+        "59cc1c3dc2b50978bad8d6d65219d33a85534d073ca882f225b515bb56a2afb2"
+      ],
+      "appsettings.json": [
+        420,
+        "939063b2227e0a5457e4a06172ce58efcaaf8d6264ac2acb37bdff2e34e94d3f"
+      ],
+      "profile": [
+        493,
+        null
+      ],
+      "shells.json": [
+        420,
+        "e8d4c9282d94443a9e51c8d16b71add1d73078c33e3be05a40c9632dd503d076"
+      ],
+      "appsettings.Development.json": [
+        420,
+        "64f78230d28bf18afb4fb2660275aaa9e8e874af346a0eb04422673b6f811d01"
+      ],
+      "profile/nuplane.lock.json": [
+        420,
+        "fc384dac1a8e3ea24ba76bf53a0cd341187116a8797bd8be2e5985963cdc4f3b"
+      ],
+      "profile/desired.json": [
+        420,
+        "68596ae529464b3e7915e6ddcfd3e629e774dbc3397681244c5d468822c9dfdd"
+      ],
+      "profile/version": [
+        420,
+        "e1138aeba6037efc191041ee59589d92c644cef8c6a94632f0635afcc21b5a7b"
+      ]
+    }
+  },
+  "stockShell": {
+    "CShells": {
+      "Shells": {
+        "default": {
+          "Name": "default",
+          "Features": {
+            "Primitives": {},
+            "Serialization": {},
+            "Mediator": {},
+            "MemoryCache": {},
+            "Events": {},
+            "Tasks": {},
+            "FileSystemDistributedLocking": {},
+            "Expressions": {},
+            "ApiCapabilities": {},
+            "ActivitiesPrimitives": {},
+            "ActivitiesSequence": {},
+            "ActivitiesFlowchart": {},
+            "ActivitiesControlFlow": {},
+            "ActivitiesRuntimeHosting": {},
+            "ActivitiesGraphRuntimeHosting": {},
+            "ActivitiesGraphDesign": {},
+            "ActivitiesDesignApi": {},
+            "ActivitiesDesignEntityFrameworkCore": {},
+            "ActivitiesDesignReconciliation": {},
+            "ClrActivityReconciliation": {
+              "Options": {
+                "FolderPath": "/app/profile-activities"
+              }
+            },
+            "WorkflowsDesignApi": {},
+            "WorkflowsDesignEntityFrameworkCore": {
+              "WorkflowTemplatesEnabled": false
+            },
+            "WorkflowDesignValidations": {},
+            "WorkflowsPublishing": {},
+            "WorkflowsPublishingApi": {},
+            "WorkflowsPublishingEntityFrameworkCore": {},
+            "WorkflowsRuntimeKernelOptionalHttpHosting": {
+              "Provider": "SQLite",
+              "SqlitePath": "/app/data/elsa-kernel.db",
+              "Tenant": "default"
+            },
+            "WorkflowsRuntimeArtifactsEntityFrameworkCorePersistence": {},
+            "WorkflowsRuntimePublicationEntityFrameworkCorePersistence": {},
+            "WorkflowsRuntimeTestScopeEntityFrameworkCorePersistence": {},
+            "StandaloneTriggersApi": false,
+            "StandaloneEventTriggerAuthoring": false,
+            "FoundationIdentityAbstractions": {},
+            "FoundationIdentityApi": {},
+            "FoundationIdentityOpenIddict": {
+              "IsDevelopmentOrDemo": false,
+              "Issuer": "https://elsa-identity.local/",
+              "ConnectionString": "Data Source=/app/data/identity.db"
+            },
+            "FoundationIdentityAspNetCoreIdentity": {
+              "IsDefault": true
+            },
+            "FoundationIdentityAspNetCoreIdentityEntityFrameworkCore": {
+              "SeedAdminUserName": "admin"
+            },
+            "IdentityIamEntityFrameworkCore": {},
+            "StandaloneHttpTriggerAuthoring": false,
+            "StandaloneScheduleTriggerAuthoring": false,
+            "PreparedStandaloneScheduleTriggers": false,
+            "ExpressionsApi": {},
+            "JavaScriptExpressions": {},
+            "JavaScriptJintEngine": {},
+            "ActivitiesScripting": {},
+            "JavaScriptActivities": {},
+            "JavaScriptWorkflowsDesign": {},
+            "JavaScriptEndpoints": {}
+          },
+          "Configuration": {
+            "WebRouting": {
+              "Path": ""
+            }
+          }
+        }
+      }
+    }
+  }
+}

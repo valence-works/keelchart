@@ -1,0 +1,128 @@
+{
+  "baseImageIndex": "sha256:5a7e8ce6ee3b678df5401d02622adeb9eb59fb277c2b96108cf647c5023ce952",
+  "decisionsSha256": "eb38029d44457d1f74a214a9fb6a048bdbbaad05d535ba4fc6b5064f0715ada5",
+  "elsaChange": "e86858b3a40f285457f69eb868292ce07aca5bb9",
+  "hostSha256": "174b071ef8a4b348f3eb6e8ed04309adb337e499acc073afbebde5c8698566fc",
+  "imageIndex": "sha256:13d0f447d02d6ef99ff6c17f329de39aaf2f5b3ddaec95fb30c26f735ae7691d",
+  "imageManifest": "sha256:42df308f49020a544d44069e8afdde91558a2fc700824e79c34e62b4583232c2",
+  "lockSha256": "68697b003660b9a9452e2233b8126a47ee4b967752b910494031b005deec71d9",
+  "shellSha256": "edb10c82d7c4fc17d4ff717c609f511f1626229dd228bb0e2f9d2b35763dff7a",
+  "bakedPackages": 199,
+  "explicitFeatures": 70,
+  "expandedFeatures": 81,
+  "nativeParticipants": [
+    "ActivitiesDesignEntityFrameworkCore",
+    "DecisionsEntityFrameworkCore",
+    "WorkflowsDesignEntityFrameworkCore",
+    "WorkflowsPublishingEntityFrameworkCore",
+    "WorkflowsRuntimeArtifactsEntityFrameworkCorePersistence",
+    "WorkflowsRuntimeTestScopeEntityFrameworkCorePersistence"
+  ],
+  "explicitMapping": null,
+  "decisionPackages": {
+    "elsa.decisions.4.0.5-preview.nupkg": "0551210e775a20d1c2c0b4fce3f05b40b14c31121da3e5091b07f4b6e2e61256",
+    "elsa.decisions.api.4.0.6-preview.nupkg": "6d87b97fb0c8cf409c6dafebd2330aedff1c559e56677cbda34901bdaca9f18e",
+    "elsa.decisions.core.4.0.5-preview.nupkg": "d1ec4aad721ac4e247cdcd27530c75c485209075a974c5d6e81630f79d9c6a2a",
+    "elsa.decisions.design.4.0.6-preview.nupkg": "a308d54f0ee42bb9a12b649868dc2daf19df34dc947eba8ef26b455c4981c85d",
+    "elsa.decisions.persistence.core.4.0.6-preview.nupkg": "acc3a7e76a017a80bd564730d0277c8205dc00a0fb23bb635e8d7c48384ba136",
+    "elsa.decisions.persistence.entityframeworkcore.4.0.6-native.1.nupkg": "eb38029d44457d1f74a214a9fb6a048bdbbaad05d535ba4fc6b5064f0715ada5",
+    "elsa.decisions.workflows.actor.4.0.1-preview.nupkg": "d58e2bbfe073580b599121b6e17a447928b2895a5f8fc619fd5816e1462f43bb"
+  },
+  "postgresImage": "postgres@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73",
+  "postgresVersion": "17.12",
+  "kernelProvider": "PostgreSql",
+  "mapping": {
+    "id": "trial.elsa/essentials-decisions-postgresql",
+    "revision": "2",
+    "sha256": "ebe9599b369ae55a6edc449dc1d737cca41bc1c297010e9ecf953486d16979d5"
+  },
+  "shared": {
+    "planDigest": "sha256:1d0f97d4b5434c1ae7454064169def5d5e59afe31faf8beba987cfb7671318be",
+    "assignments": {
+      "example/decisions": [
+        "primary",
+        "default"
+      ],
+      "example/workflows": [
+        "primary",
+        "default"
+      ]
+    },
+    "workflowsDatabase": "approval",
+    "decisionsDatabase": "approval",
+    "writeLine": {
+      "version": "167didBGvU0",
+      "artifact": "artifact-17b9ecddf29f",
+      "execution": "A8D3C75CB2C2F077453A65CEF024E5B0912DCDF4927B0C78A4B398AB837A389B",
+      "status": "Completed",
+      "incidents": 0
+    },
+    "approval": {
+      "version": "167diqIPW8x",
+      "artifact": "artifact-339dc2f914b0",
+      "execution": "EBCB1F8C8AF8B3C22E906D1830F8FBFF2097E3B6F58AE887A4E773D48FB1D416",
+      "status": "Completed",
+      "incidents": 0
+    },
+    "asset": "decision-add99446bac44780803bcca77cfbda74",
+    "version": "version-5b445fc5d67e4744aa7b23eb5ba0e41a",
+    "contentHash": "4d50ea39b9a201d5540a2ee094ced4bad90722290248ea879926e681ff238f70",
+    "input": 500,
+    "result": "Automatic",
+    "migrationCounts": {
+      "Decisions": 1,
+      "WorkflowsDesign": 5,
+      "Runtime": 21,
+      "ActivitiesDesign": 2,
+      "PublishingSnapshotReview": 2
+    },
+    "freshContainerReadback": true
+  },
+  "override": {
+    "planDigest": "sha256:d3b83dcff87269fcf3bab062b4e205a9a09457c20e36335076108da4ac9f52d4",
+    "assignments": {
+      "example/decisions": [
+        "secondary",
+        "explicit"
+      ],
+      "example/workflows": [
+        "primary",
+        "default"
+      ]
+    },
+    "workflowsDatabase": "workflows",
+    "decisionsDatabase": "decisions",
+    "writeLine": {
+      "version": "167dl3VcYeF",
+      "artifact": "artifact-2df43dd20198",
+      "execution": "7A67E8AE58687F765537E784D338CCC96E39C015248051CF4AC35217F8C51C6D",
+      "status": "Completed",
+      "incidents": 0
+    },
+    "approval": {
+      "version": "167dlAoimx2",
+      "artifact": "artifact-a3364a4fba4b",
+      "execution": "420A95E2821BB630748BED1B6FD6DE07E8C5A6CF8185D53F96BCEB9F67940603",
+      "status": "Completed",
+      "incidents": 0
+    },
+    "asset": "decision-ff83838cbb664e369dee72a9fad1c72c",
+    "version": "version-4824aef49f9f41cf8e8dd85b99b1334f",
+    "contentHash": "4d50ea39b9a201d5540a2ee094ced4bad90722290248ea879926e681ff238f70",
+    "input": 500,
+    "result": "Automatic",
+    "migrationCounts": {
+      "Decisions": 1,
+      "WorkflowsDesign": 5,
+      "Runtime": 21,
+      "ActivitiesDesign": 2,
+      "PublishingSnapshotReview": 2
+    }
+  },
+  "sharedResource": {
+    "Elsa__Persistence__DefaultResource": "primary",
+    "Elsa__Persistence__Resources__primary__Provider": "PostgreSql",
+    "Elsa__Persistence__Resources__primary__ConnectionName": "Shared"
+  },
+  "invalidOverrideRefusal": "resource-not-found"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "example.scheduling",
+  "revision": "1.0.0",
+  "capabilities": [
+    {
+      "id": "example.scheduling/run-on-schedule",
+      "title": "Run on a schedule",
+      "contributions": [
+        "example.scheduling/recurring-starts",
+        "example.scheduling/timer-activity"
+      ]
+    }
+  ],
+  "contributions": [
+    { "id": "example.scheduling/recurring-starts", "revision": "1.0.0", "requires": [] },
+    { "id": "example.scheduling/timer-activity", "revision": "1.0.0", "requires": [] }
+  ]
+}

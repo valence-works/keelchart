@@ -1,0 +1,653 @@
+{
+  "id": "pilot.elsa/manifests",
+  "revision": "02d9d48e1302bd0b5e5e4b37250c4288d2428c31",
+  "hosts": [
+    {
+      "id": "pilot.elsa/core-server",
+      "available": [
+        {
+          "id": "Elsa.Activities.Scheduling",
+          "version": "4.0.33-preview",
+          "sha512": "dalsNLeBAF3wFvAXxkMxAhYzk9GEsmXCfJSxLOnkgRjbg+IeTtkn+s92AJAmryE68smpYB+84lUexJL19ii9gQ=="
+        }
+      ],
+      "features": [
+        {
+          "id": "ActivitiesControlFlow",
+          "manifestId": "Elsa.Activities.ControlFlow.ActivitiesControlFlow",
+          "packageId": "Elsa.Activities.ControlFlow",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "ActivitiesDesignApi",
+          "manifestId": "Elsa.Activities.Design.Api.ActivitiesDesignApi",
+          "packageId": "Elsa.Activities.Design.Api",
+          "requires": [
+            "ApiCapabilities",
+            "Expressions",
+            "WorkflowDesignValidations"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "ActivitiesDesignEntityFrameworkCore",
+          "manifestId": "Elsa.Activities.Design.Persistence.EntityFrameworkCore.ActivitiesDesignEntityFrameworkCore",
+          "packageId": "Elsa.Activities.Design.Persistence.EntityFrameworkCore",
+          "requires": [],
+          "publicBooleanSettings": [
+            "Pooling"
+          ]
+        },
+        {
+          "id": "ActivitiesDesignReconciliation",
+          "manifestId": "Elsa.Activities.Design.Reconciliation.ActivitiesDesignReconciliation",
+          "packageId": "Elsa.Activities.Design.Reconciliation",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "ActivitiesFlowchart",
+          "manifestId": "Elsa.Activities.Flowchart.ActivitiesFlowchart",
+          "packageId": "Elsa.Activities.Flowchart",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "ActivitiesGraphDesign",
+          "manifestId": "Elsa.Activities.Graph.Design.ActivitiesGraphDesign",
+          "packageId": "Elsa.Activities.Graph.Design",
+          "requires": [
+            "ActivitiesDesignApi",
+            "WorkflowsPublishing"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "ActivitiesGraphRuntimeHosting",
+          "manifestId": "Elsa.Activities.Graph.Runtime.ActivitiesGraphRuntimeHosting",
+          "packageId": "Elsa.Activities.Graph.Runtime",
+          "requires": [
+            "ActivitiesRuntimeHosting"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "ActivitiesPrimitives",
+          "manifestId": "Elsa.Activities.Primitives.ActivitiesPrimitives",
+          "packageId": "Elsa.Activities.Primitives",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "ActivitiesRuntimeHosting",
+          "manifestId": "Elsa.Activities.Runtime.Hosting.ActivitiesRuntimeHosting",
+          "packageId": "Elsa.Activities.Runtime.Hosting",
+          "requires": [
+            "Events",
+            "Serialization",
+            "Tasks"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "ActivitiesScripting",
+          "manifestId": "Elsa.Activities.Scripting.ActivitiesScripting",
+          "packageId": "Elsa.Activities.Scripting",
+          "requires": [
+            "JavaScriptJintEngine"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "ActivitiesSequence",
+          "manifestId": "Elsa.Activities.Sequence.ActivitiesSequence",
+          "packageId": "Elsa.Activities.Sequence",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "ApiCapabilities",
+          "manifestId": "Elsa.Api.Capabilities.ApiCapabilities",
+          "packageId": "Elsa.Api.Capabilities",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "ClrActivityReconciliation",
+          "manifestId": "Elsa.Activities.Design.Reconciliation.Clr.ClrActivityReconciliation",
+          "packageId": "Elsa.Activities.Design.Reconciliation.Clr",
+          "requires": [
+            "Expressions"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "Events",
+          "manifestId": "Elsa.Events.Events",
+          "packageId": "Elsa.Events",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "Expressions",
+          "manifestId": "Elsa.Expressions.Expressions",
+          "packageId": "Elsa.Expressions",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "ExpressionsApi",
+          "manifestId": "Elsa.Expressions.Api.ExpressionsApi",
+          "packageId": "Elsa.Expressions.Api",
+          "requires": [
+            "ApiCapabilities",
+            "Expressions"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "FileSystemDistributedLocking",
+          "manifestId": "Elsa.Locking.FileSystem.FileSystemDistributedLocking",
+          "packageId": "Elsa.Locking.FileSystem",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "FoundationIdentityAbstractions",
+          "manifestId": "Elsa.Foundation.Identity.FoundationIdentityAbstractions",
+          "packageId": "Elsa.Foundation.Identity",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "FoundationIdentityApi",
+          "manifestId": "Elsa.Foundation.Identity.Api.FoundationIdentityApi",
+          "packageId": "Elsa.Foundation.Identity.Api",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "FoundationIdentityAspNetCoreIdentity",
+          "manifestId": "Elsa.Foundation.Identity.AspNetCoreIdentity.FoundationIdentityAspNetCoreIdentity",
+          "packageId": "Elsa.Foundation.Identity.AspNetCoreIdentity",
+          "requires": [],
+          "publicBooleanSettings": [
+            "IsDefault"
+          ]
+        },
+        {
+          "id": "FoundationIdentityAspNetCoreIdentityEntityFrameworkCore",
+          "manifestId": "Elsa.Foundation.Identity.AspNetCoreIdentity.EntityFrameworkCore.FoundationIdentityAspNetCoreIdentityEntityFrameworkCore",
+          "packageId": "Elsa.Foundation.Identity.AspNetCoreIdentity.EntityFrameworkCore",
+          "requires": [],
+          "publicBooleanSettings": [
+            "IsDevelopmentOrDemo",
+            "Pooling"
+          ]
+        },
+        {
+          "id": "FoundationIdentityOpenIddict",
+          "manifestId": "Elsa.Foundation.Identity.OpenIddict.FoundationIdentityOpenIddict",
+          "packageId": "Elsa.Foundation.Identity.OpenIddict",
+          "requires": [],
+          "publicBooleanSettings": [
+            "AutoMigrate",
+            "IsDevelopmentOrDemo"
+          ]
+        },
+        {
+          "id": "IdentityIamEntityFrameworkCore",
+          "manifestId": "Elsa.Foundation.Identity.Persistence.EntityFrameworkCore.IdentityIamEntityFrameworkCore",
+          "packageId": "Elsa.Foundation.Identity.Persistence.EntityFrameworkCore",
+          "requires": [],
+          "publicBooleanSettings": [
+            "Pooling"
+          ]
+        },
+        {
+          "id": "IdentityProviderConfigurationEntityFrameworkCore",
+          "manifestId": "Elsa.Foundation.Identity.Persistence.EntityFrameworkCore.IdentityProviderConfigurationEntityFrameworkCore",
+          "packageId": "Elsa.Foundation.Identity.Persistence.EntityFrameworkCore",
+          "requires": [],
+          "publicBooleanSettings": [
+            "Pooling"
+          ]
+        },
+        {
+          "id": "JavaScriptActivities",
+          "manifestId": "Elsa.Workflows.Runtime.JavaScript.JavaScriptActivities",
+          "packageId": "Elsa.Workflows.Runtime.JavaScript",
+          "requires": [
+            "JavaScriptJintEngine"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "JavaScriptEndpoints",
+          "manifestId": "Elsa.Workflows.Runtime.JavaScript.JavaScriptEndpoints",
+          "packageId": "Elsa.Workflows.Runtime.JavaScript",
+          "requires": [
+            "JavaScriptJintEngine"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "JavaScriptExpressions",
+          "manifestId": "Elsa.Expressions.JavaScript.JavaScriptExpressions",
+          "packageId": "Elsa.Expressions.JavaScript",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "JavaScriptJintEngine",
+          "manifestId": "Elsa.Expressions.JavaScript.Jint.JavaScriptJintEngine",
+          "packageId": "Elsa.Expressions.JavaScript.Jint",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "JavaScriptWorkflowsDesign",
+          "manifestId": "Elsa.Workflows.Design.JavaScript.JavaScriptWorkflowsDesign",
+          "packageId": "Elsa.Workflows.Design.JavaScript",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "KernelActivitiesScheduling",
+          "manifestId": "Elsa.Activities.Scheduling.KernelActivitiesScheduling",
+          "packageId": "Elsa.Activities.Scheduling",
+          "requires": [
+            "WorkflowsRuntimeScheduleCalculation"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "Mediator",
+          "manifestId": "Elsa.Mediator.Mediator",
+          "packageId": "Elsa.Mediator",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "MemoryCache",
+          "manifestId": "Elsa.Caching.Memory.MemoryCache",
+          "packageId": "Elsa.Caching.Memory",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "PreparedStandaloneScheduleTriggers",
+          "manifestId": "Elsa.Activities.Scheduling.PreparedStandaloneScheduleTriggers",
+          "packageId": "Elsa.Activities.Scheduling",
+          "requires": [
+            "WorkflowsRuntimePreparedStandaloneRecurringTriggers"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "Primitives",
+          "manifestId": "Elsa.Primitives.Hosting.Primitives",
+          "packageId": "Elsa.Primitives.Hosting",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "Serialization",
+          "manifestId": "Elsa.Serialization.SystemText.Serialization",
+          "packageId": "Elsa.Serialization.SystemText",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "StandaloneEventTriggerAuthoring",
+          "manifestId": "Elsa.Activities.Primitives.StandaloneEventTriggerAuthoring",
+          "packageId": "Elsa.Activities.Primitives",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "StandaloneScheduleTriggerAuthoring",
+          "manifestId": "Elsa.Activities.Scheduling.StandaloneScheduleTriggerAuthoring",
+          "packageId": "Elsa.Activities.Scheduling",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "StandaloneTriggersApi",
+          "manifestId": "Elsa.Workflows.Runtime.Api.StandaloneTriggers.StandaloneTriggersApi",
+          "packageId": "Elsa.Workflows.Runtime.Api.StandaloneTriggers",
+          "requires": [
+            "ApiCapabilities",
+            "Events"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "Tasks",
+          "manifestId": "Elsa.Tasks.Tasks",
+          "packageId": "Elsa.Tasks",
+          "requires": [],
+          "publicBooleanSettings": [
+            "StartupTasksOnly"
+          ]
+        },
+        {
+          "id": "WorkflowDesignValidations",
+          "manifestId": "Elsa.Workflows.Design.Validations.WorkflowDesignValidations",
+          "packageId": "Elsa.Workflows.Design.Validations",
+          "requires": [
+            "Events"
+          ],
+          "publicBooleanSettings": [
+            "MemberReads"
+          ]
+        },
+        {
+          "id": "WorkflowsActivationChannels",
+          "manifestId": "Elsa.Workflows.Runtime.Publications.WorkflowsActivationChannels",
+          "packageId": "Elsa.Workflows.Runtime.Publications",
+          "requires": [],
+          "publicBooleanSettings": [
+            "AllowAdHocChannels"
+          ]
+        },
+        {
+          "id": "WorkflowsDesignApi",
+          "manifestId": "Elsa.Workflows.Design.Api.WorkflowsDesignApi",
+          "packageId": "Elsa.Workflows.Design.Api",
+          "requires": [
+            "ApiCapabilities",
+            "WorkflowDesignValidations"
+          ],
+          "publicBooleanSettings": [
+            "WorkflowOrganizationEnabled"
+          ]
+        },
+        {
+          "id": "WorkflowsDesignEntityFrameworkCore",
+          "manifestId": "Elsa.Workflows.Design.Persistence.EntityFrameworkCore.WorkflowsDesignEntityFrameworkCore",
+          "packageId": "Elsa.Workflows.Design.Persistence.EntityFrameworkCore",
+          "requires": [],
+          "publicBooleanSettings": [
+            "Pooling",
+            "WorkflowTemplatesEnabled"
+          ]
+        },
+        {
+          "id": "WorkflowsPublishing",
+          "manifestId": "Elsa.Workflows.Publishing.WorkflowsPublishing",
+          "packageId": "Elsa.Workflows.Publishing",
+          "requires": [
+            "Events",
+            "WorkflowDesignValidations"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "WorkflowsPublishingApi",
+          "manifestId": "Elsa.Workflows.Publishing.Api.WorkflowsPublishingApi",
+          "packageId": "Elsa.Workflows.Publishing.Api",
+          "requires": [
+            "ApiCapabilities",
+            "WorkflowsPublishing"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "WorkflowsPublishingEntityFrameworkCore",
+          "manifestId": "Elsa.Workflows.Publishing.Persistence.EntityFrameworkCore.WorkflowsPublishingEntityFrameworkCore",
+          "packageId": "Elsa.Workflows.Publishing.Persistence.EntityFrameworkCore",
+          "requires": [
+            "WorkflowsPublishing"
+          ],
+          "publicBooleanSettings": [
+            "Pooling"
+          ]
+        },
+        {
+          "id": "WorkflowsPublishingReleaseCapture",
+          "manifestId": "Elsa.Workflows.Publishing.WorkflowsPublishingReleaseCapture",
+          "packageId": "Elsa.Workflows.Publishing",
+          "requires": [
+            "WorkflowReleaseCapture",
+            "WorkflowReleaseRuntimeSourceClosure"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "WorkflowsPublishingReleaseCatalogCapture",
+          "manifestId": "Elsa.Workflows.Publishing.WorkflowsPublishingReleaseCatalogCapture",
+          "packageId": "Elsa.Workflows.Publishing",
+          "requires": [
+            "WorkflowsPublishingReleaseCapture"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "WorkflowsRuntimeArtifactsEntityFrameworkCorePersistence",
+          "manifestId": "Elsa.Workflows.Runtime.Persistence.Artifacts.EntityFrameworkCore.WorkflowsRuntimeArtifactsEntityFrameworkCorePersistence",
+          "packageId": "Elsa.Workflows.Runtime.Persistence.Artifacts.EntityFrameworkCore",
+          "requires": [
+            "Tasks"
+          ],
+          "publicBooleanSettings": [
+            "CacheWorkflowExecutables",
+            "Pooling"
+          ]
+        },
+        {
+          "id": "WorkflowsRuntimeKernel",
+          "manifestId": "Elsa.Workflows.Runtime.KernelHost.WorkflowsRuntimeKernel",
+          "packageId": "Elsa.Workflows.Runtime.KernelHost",
+          "requires": [
+            "WorkflowsPublishing"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "WorkflowsRuntimeKernelHosting",
+          "manifestId": "Elsa.Workflows.Runtime.KernelHosting.WorkflowsRuntimeKernelHosting",
+          "packageId": "Elsa.Workflows.Runtime.KernelHosting",
+          "requires": [
+            "JavaScriptJintEngine",
+            "KernelActivitiesHttp",
+            "Tasks",
+            "WorkflowsRuntimeKernelRetainedApi"
+          ],
+          "publicBooleanSettings": [
+            "ActorUserTaskWaits",
+            "AtomicAdmission",
+            "AtomicFirstTurn",
+            "AtomicGroupCommit",
+            "PreparedStandaloneStarts",
+            "UpgradeActorStoreFormat"
+          ]
+        },
+        {
+          "id": "WorkflowsRuntimeKernelInProcessHosting",
+          "manifestId": "Elsa.Workflows.Runtime.KernelInProcessHosting.WorkflowsRuntimeKernelInProcessHosting",
+          "packageId": "Elsa.Workflows.Runtime.KernelInProcessHosting",
+          "requires": [
+            "JavaScriptJintEngine",
+            "Tasks",
+            "WorkflowsRuntimeKernel"
+          ],
+          "publicBooleanSettings": [
+            "ActorUserTaskWaits",
+            "AtomicAdmission",
+            "AtomicFirstTurn",
+            "AtomicGroupCommit",
+            "PreparedStandaloneStarts",
+            "UpgradeActorStoreFormat"
+          ]
+        },
+        {
+          "id": "WorkflowsRuntimeKernelOptionalHttpHosting",
+          "manifestId": "Elsa.Workflows.Runtime.KernelHosting.WorkflowsRuntimeKernelOptionalHttpHosting",
+          "packageId": "Elsa.Workflows.Runtime.KernelHosting",
+          "requires": [
+            "JavaScriptJintEngine",
+            "Tasks",
+            "WorkflowsRuntimeKernelRetainedApi"
+          ],
+          "publicBooleanSettings": [
+            "ActorUserTaskWaits",
+            "AtomicAdmission",
+            "AtomicFirstTurn",
+            "AtomicGroupCommit",
+            "PreparedStandaloneStarts",
+            "UpgradeActorStoreFormat"
+          ]
+        },
+        {
+          "id": "WorkflowsRuntimeKernelRetainedApi",
+          "manifestId": "Elsa.Workflows.Runtime.KernelApi.WorkflowsRuntimeKernelRetainedApi",
+          "packageId": "Elsa.Workflows.Runtime.KernelApi",
+          "requires": [
+            "ApiCapabilities",
+            "WorkflowsRuntimeKernel"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "WorkflowsRuntimeKernelUserTasksApi",
+          "manifestId": "Elsa.Workflows.Runtime.KernelApi.WorkflowsRuntimeKernelUserTasksApi",
+          "packageId": "Elsa.Workflows.Runtime.KernelApi",
+          "requires": [
+            "WorkflowsRuntimeKernelRetainedApi",
+            "WorkflowsRuntimeUserTaskArchiveEntityFrameworkCore"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "WorkflowsRuntimePreparedStandaloneEntityFrameworkCorePersistence",
+          "manifestId": "Elsa.Workflows.Runtime.Persistence.Standalone.EntityFrameworkCore.WorkflowsRuntimePreparedStandaloneEntityFrameworkCorePersistence",
+          "packageId": "Elsa.Workflows.Runtime.Persistence.Standalone.EntityFrameworkCore",
+          "requires": [
+            "Events",
+            "WorkflowsRuntimePublicationEntityFrameworkCorePersistence"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "WorkflowsRuntimePreparedStandaloneRecurringTriggers",
+          "manifestId": "Elsa.Workflows.Runtime.PreparedSchedules.WorkflowsRuntimePreparedStandaloneRecurringTriggers",
+          "packageId": "Elsa.Workflows.Runtime.PreparedSchedules",
+          "requires": [
+            "WorkflowsRuntimePreparedStandaloneSourcePump"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "WorkflowsRuntimePreparedStandaloneSourcePump",
+          "manifestId": "Elsa.Workflows.Runtime.PreparedSchedules.WorkflowsRuntimePreparedStandaloneSourcePump",
+          "packageId": "Elsa.Workflows.Runtime.PreparedSchedules",
+          "requires": [
+            "Tasks",
+            "WorkflowsRuntimePreparedStandaloneEntityFrameworkCorePersistence"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "WorkflowsRuntimePublicationEntityFrameworkCorePersistence",
+          "manifestId": "Elsa.Workflows.Runtime.Persistence.Artifacts.EntityFrameworkCore.WorkflowsRuntimePublicationEntityFrameworkCorePersistence",
+          "packageId": "Elsa.Workflows.Runtime.Persistence.Artifacts.EntityFrameworkCore",
+          "requires": [
+            "WorkflowsRuntimeArtifactsEntityFrameworkCorePersistence"
+          ],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "WorkflowsRuntimeScheduleCalculation",
+          "manifestId": "Elsa.Workflows.Runtime.PreparedSchedules.WorkflowsRuntimeScheduleCalculation",
+          "packageId": "Elsa.Workflows.Runtime.PreparedSchedules",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "WorkflowsRuntimeTestScopeEntityFrameworkCorePersistence",
+          "manifestId": "Elsa.Workflows.Runtime.Persistence.Artifacts.EntityFrameworkCore.WorkflowsRuntimeTestScopeEntityFrameworkCorePersistence",
+          "packageId": "Elsa.Workflows.Runtime.Persistence.Artifacts.EntityFrameworkCore",
+          "requires": [
+            "Tasks"
+          ],
+          "publicBooleanSettings": [
+            "Pooling"
+          ]
+        },
+        {
+          "id": "WorkflowsRuntimeUserTaskArchiveEntityFrameworkCore",
+          "manifestId": "Elsa.Workflows.Runtime.Persistence.Artifacts.EntityFrameworkCore.WorkflowsRuntimeUserTaskArchiveEntityFrameworkCore",
+          "packageId": "Elsa.Workflows.Runtime.Persistence.Artifacts.EntityFrameworkCore",
+          "requires": [
+            "WorkflowsRuntimeArtifactsEntityFrameworkCorePersistence"
+          ],
+          "publicBooleanSettings": []
+        }
+      ]
+    },
+    {
+      "id": "pilot.elsa/core-studio",
+      "available": [],
+      "features": [
+        {
+          "id": "BackendsStudio",
+          "manifestId": null,
+          "packageId": null,
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "FeatureManagement",
+          "manifestId": null,
+          "packageId": null,
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "JavaScriptExpressionEditorStudio",
+          "manifestId": "Elsa.Studio.ExpressionEditors.JavaScript.JavaScriptExpressionEditorStudio",
+          "packageId": "Elsa.Studio.ExpressionEditors.JavaScript",
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "StudioApi",
+          "manifestId": null,
+          "packageId": null,
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "ThemeManagement",
+          "manifestId": null,
+          "packageId": null,
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "ThemePicker",
+          "manifestId": null,
+          "packageId": null,
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "ThemeStoreCore",
+          "manifestId": null,
+          "packageId": null,
+          "requires": [],
+          "publicBooleanSettings": []
+        },
+        {
+          "id": "WorkflowsStudio",
+          "manifestId": "Elsa.Studio.Workflows.WorkflowsStudio",
+          "packageId": "Elsa.Studio.Workflows",
+          "requires": [],
+          "publicBooleanSettings": []
+        }
+      ]
+    }
+  ]
+}

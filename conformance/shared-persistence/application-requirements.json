@@ -1,0 +1,53 @@
+{
+  "schema": "acs/application-requirements/pilot-1",
+  "application": "example/purchase-approval",
+  "planDigest": "sha256:3b341295d87b72ea27ad2bc6ebe2062099e927f1e584250aa2273c639e2896f1",
+  "mapping": {
+    "id": "example/host-postgresql",
+    "revision": "1",
+    "sha256": "0ddbcd39c0c7d7e53534b56fb78ffa08085b0c281d1a711f25c31966c71a18bb"
+  },
+  "targets": [
+    {
+      "id": "server",
+      "platform": "linux/arm64",
+      "imageDigest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  ],
+  "connections": [
+    {
+      "id": "primary",
+      "type": "relational",
+      "provider": "postgresql",
+      "roles": [
+        "read-write"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "target": "server",
+      "consumer": "example/decisions",
+      "slot": "store",
+      "category": "persistence",
+      "type": "relational",
+      "provider": "postgresql",
+      "role": "read-write",
+      "connection": "primary",
+      "source": "default",
+      "stage": "deployment"
+    },
+    {
+      "target": "server",
+      "consumer": "example/workflows",
+      "slot": "store",
+      "category": "persistence",
+      "type": "relational",
+      "provider": "postgresql",
+      "role": "read-write",
+      "connection": "primary",
+      "source": "default",
+      "stage": "deployment"
+    }
+  ]
+}

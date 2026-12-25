@@ -1,0 +1,49 @@
+{
+  "application": "example/purchase-approval",
+  "intent": {
+    "schema": "keelchart/connections-1",
+    "catalog": {
+      "id": "example/approvals",
+      "revision": "1",
+      "sha256": "5c70e098bc4b75f9e66b0e903e92a7a6bd4079cc0f403974ce0d826cbd0ece4d"
+    },
+    "preset": {
+      "id": "example/host",
+      "revision": "1",
+      "sha256": "4e4f27c465fb79c9a555a9f81bfcb8c3612600b8463f15b5b5baede3ee3fc79e"
+    },
+    "mappings": {
+      "id": "example/host-postgresql",
+      "revision": "1",
+      "sha256": "0ddbcd39c0c7d7e53534b56fb78ffa08085b0c281d1a711f25c31966c71a18bb"
+    },
+    "inventory": {
+      "id": "example/host-inventory",
+      "revision": "1",
+      "sha256": "3fa30111df847d9a21a9e0b8d40c9fab09c5af35e5d115428d3b3c82b3142534"
+    },
+    "capabilities": [
+      "example/purchase-approval"
+    ],
+    "enable": [],
+    "remove": [],
+    "settings": []
+  },
+  "connections": [
+    {
+      "id": "primary",
+      "type": "relational",
+      "provider": "postgresql",
+      "roles": [
+        "read-write"
+      ]
+    }
+  ],
+  "defaults": [
+    {
+      "category": "persistence",
+      "connection": "primary"
+    }
+  ],
+  "overrides": []
+}

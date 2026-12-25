@@ -1,0 +1,118 @@
+{
+  "imageIndex": "sha256:5a7e8ce6ee3b678df5401d02622adeb9eb59fb277c2b96108cf647c5023ce952",
+  "imageManifest": "sha256:78cce14b60913142e613985a5e17a247830f6f5438cee9f7921b9aaad525944f",
+  "bakedPackages": 199,
+  "lockSha256": "446fc17f910bb5d4e06c5b426da88dc829f3f56203d983d7827577df387acbaf",
+  "shellSha256": "88673ec5499fd6e653e846f245862a377b69c7131b756f858793edcd4092c2fc",
+  "explicitFeatures": 70,
+  "expandedFeatures": 81,
+  "nativeParticipants": [
+    "ActivitiesDesignEntityFrameworkCore",
+    "WorkflowsDesignEntityFrameworkCore",
+    "WorkflowsPublishingEntityFrameworkCore",
+    "WorkflowsRuntimeArtifactsEntityFrameworkCorePersistence",
+    "WorkflowsRuntimeTestScopeEntityFrameworkCorePersistence"
+  ],
+  "explicitMapping": "DecisionsEntityFrameworkCore",
+  "decisionPackages": {
+    "elsa.decisions.4.0.5-preview.nupkg": "0551210e775a20d1c2c0b4fce3f05b40b14c31121da3e5091b07f4b6e2e61256",
+    "elsa.decisions.api.4.0.6-preview.nupkg": "6d87b97fb0c8cf409c6dafebd2330aedff1c559e56677cbda34901bdaca9f18e",
+    "elsa.decisions.core.4.0.5-preview.nupkg": "d1ec4aad721ac4e247cdcd27530c75c485209075a974c5d6e81630f79d9c6a2a",
+    "elsa.decisions.design.4.0.6-preview.nupkg": "a308d54f0ee42bb9a12b649868dc2daf19df34dc947eba8ef26b455c4981c85d",
+    "elsa.decisions.persistence.core.4.0.6-preview.nupkg": "acc3a7e76a017a80bd564730d0277c8205dc00a0fb23bb635e8d7c48384ba136",
+    "elsa.decisions.persistence.entityframeworkcore.4.0.6-preview.nupkg": "2b722b0043b90e28f5912b7cbaa858977d154b3f35c69216e1a3a4959469a2b7",
+    "elsa.decisions.workflows.actor.4.0.1-preview.nupkg": "d58e2bbfe073580b599121b6e17a447928b2895a5f8fc619fd5816e1462f43bb"
+  },
+  "postgresImage": "postgres@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73",
+  "postgresVersion": "17.12",
+  "rootOnlyPublicTables": 0,
+  "kernelProvider": "PostgreSql",
+  "mapping": {
+    "id": "trial.elsa/essentials-decisions-postgresql",
+    "revision": "1",
+    "sha256": "c9fdb272c90e62bd4398f97e8aa026322fef53974f87459e59929181abef7d15"
+  },
+  "shared": {
+    "planDigest": "sha256:be714da03df469d29913a0c14756a40dcd9c3d2a9ef9b13e3eae5a2fbe0949f4",
+    "assignments": {
+      "example/decisions": [
+        "primary",
+        "default"
+      ],
+      "example/workflows": [
+        "primary",
+        "default"
+      ]
+    },
+    "workflowsDatabase": "approval",
+    "decisionsDatabase": "approval",
+    "writeLine": {
+      "version": "167K93lQU3B",
+      "artifact": "artifact-16f6f3dc1220",
+      "execution": "4AEB47661994594AE7E8376BC2CAADC1E6C05F6D63D08AD77D520D0ACE6BD6E8",
+      "status": "Completed",
+      "incidents": 0
+    },
+    "approval": {
+      "version": "167K99Su3Cw",
+      "artifact": "artifact-9f7c49ecb365",
+      "execution": "23B73490291DEBE5F3B7C392BDCDDC0292354E5672E2CE690D982B03D316A202",
+      "status": "Completed",
+      "incidents": 0
+    },
+    "asset": "decision-a65068f649a4401bae17fce07cc048be",
+    "version": "version-6eef6fded5fd45809c379396289b2c4d",
+    "contentHash": "4d50ea39b9a201d5540a2ee094ced4bad90722290248ea879926e681ff238f70",
+    "input": 500,
+    "result": "Automatic",
+    "migrationCounts": {
+      "Decisions": 1,
+      "WorkflowsDesign": 5,
+      "Runtime": 21,
+      "ActivitiesDesign": 2,
+      "PublishingSnapshotReview": 2
+    },
+    "freshContainerReadback": true
+  },
+  "override": {
+    "planDigest": "sha256:4cd3c4942c30e7921b5358b3e3a613aa1bdf80183ef11b7b341a2ec265bf8407",
+    "assignments": {
+      "example/decisions": [
+        "secondary",
+        "explicit"
+      ],
+      "example/workflows": [
+        "primary",
+        "default"
+      ]
+    },
+    "workflowsDatabase": "workflows",
+    "decisionsDatabase": "decisions",
+    "writeLine": {
+      "version": "167KAbl9lyp",
+      "artifact": "artifact-d5232db99be0",
+      "execution": "C0319A14A0167F4981E1CEDD31B38C6A619450D6029499B082B8AC24510E734D",
+      "status": "Completed",
+      "incidents": 0
+    },
+    "approval": {
+      "version": "167KAhVfH5s",
+      "artifact": "artifact-d078a72a4373",
+      "execution": "97A4F0A2FE022BC500CF093C95BBF6513F2BAD3F3092574B1E765D7698465122",
+      "status": "Completed",
+      "incidents": 0
+    },
+    "asset": "decision-9f1c63d5acd64007aaeac680ed425ba6",
+    "version": "version-36a8906255dc48198160c5d41cfbde71",
+    "contentHash": "4d50ea39b9a201d5540a2ee094ced4bad90722290248ea879926e681ff238f70",
+    "input": 500,
+    "result": "Automatic",
+    "migrationCounts": {
+      "Decisions": 1,
+      "WorkflowsDesign": 5,
+      "Runtime": 21,
+      "ActivitiesDesign": 2,
+      "PublishingSnapshotReview": 2
+    }
+  }
+}

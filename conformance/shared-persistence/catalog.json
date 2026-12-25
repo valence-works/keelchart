@@ -1,0 +1,21 @@
+{
+  "id": "example/approvals",
+  "revision": "1",
+  "capabilities": [
+    { "id": "example/purchase-approval", "title": "Route purchase approvals", "contributions": ["example/decisions"] }
+  ],
+  "contributions": [
+    {
+      "id": "example/decisions",
+      "revision": "1",
+      "requires": ["example/workflows"],
+      "slots": [{ "id": "store", "category": "persistence", "type": "relational", "role": "read-write" }]
+    },
+    {
+      "id": "example/workflows",
+      "revision": "1",
+      "requires": [],
+      "slots": [{ "id": "store", "category": "persistence", "type": "relational", "role": "read-write" }]
+    }
+  ]
+}

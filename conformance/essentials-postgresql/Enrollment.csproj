@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <Reference Include="$(ImageRoot)/CShells.dll;$(ImageRoot)/CShells.Abstractions.dll;$(ImageRoot)/Elsa.Persistence.EntityFramework.dll" Private="false" />
+  </ItemGroup>
+</Project>

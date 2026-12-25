@@ -1,0 +1,47 @@
+{
+  "stage": "fresh",
+  "variant": "stock",
+  "manifest": "sha256:25d7bfdf7f6d5ceb430876cacca03d213d46956b5b606f7f02e5f98322f4567a",
+  "container": "b344f0889ecc19a0424f3e721d10332315bfa653bc975584f528ed0061193934",
+  "emptyCache": true,
+  "readySeconds": 7.402,
+  "core": {
+    "unauthenticatedStatus": 401,
+    "loginStatus": "authenticated",
+    "executionId": "CA14AC504F1FCE346E9EF7302BA3BFD68D5C1317311C53007675D89331F9F9BD",
+    "workflowStatus": "Completed",
+    "output": "elsa-profile-smoke-3da3cc8ac8f14c9e89f3d9a0ba6e2245-42",
+    "outputExpressionType": "JavaScript",
+    "standaloneTriggerTypes": null,
+    "activityHistoryEventId": "history:1b54707eb40da3ba4dfe9afce9d2d36ce1d49b8ae0b650b10b7601a1c4b1be07"
+  },
+  "timerDefinitions": 0,
+  "triggerCatalogStatus": 404,
+  "afterReconcile": {
+    "unauthenticatedStatus": 401,
+    "loginStatus": "authenticated",
+    "executionId": "CEB647D075C5041CB8E660D9CA136BD06550F6A2832D8C5D4DA52DC59917D029",
+    "workflowStatus": "Completed",
+    "output": "elsa-profile-smoke-8c0b9132a9f746489c5eeac851edff3b-42",
+    "outputExpressionType": "JavaScript",
+    "standaloneTriggerTypes": [],
+    "activityHistoryEventId": "history:2c66a6940c20c95c1cb97adfc03fa24d31114b4890a159212645fc8d3f569881"
+  },
+  "finalReadiness": {
+    "status": "ready",
+    "shells": [
+      {
+        "name": "default",
+        "state": "Active",
+        "generation": 1,
+        "active": true,
+        "reason": null
+      }
+    ]
+  },
+  "restartRequiredOnReconcile": true,
+  "analyzerDiscoveryWarning": true,
+  "failureCategories": [
+    "fail: Elsa.Foundation.Hosting.NuplaneIntegrationOptionsSetup[0]"
+  ]
+}

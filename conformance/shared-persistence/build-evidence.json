@@ -1,0 +1,10 @@
+{
+  "planDigest": "sha256:3b341295d87b72ea27ad2bc6ebe2062099e927f1e584250aa2273c639e2896f1",
+  "targets": [
+    {
+      "id": "server",
+      "platform": "linux/arm64",
+      "imageDigest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  ]
+}

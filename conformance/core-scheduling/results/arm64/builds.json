@@ -1,0 +1,156 @@
+{
+  "stock": {
+    "plan": "sha256:a1121c60e45df6bd22f4d22c988ababe886d947fbcb22af7024f7733bfda6dda",
+    "recipe": "sha256:4e3e07c453676de1f85a54b95eadbefa77fd088a21057c3e018e4121f648aaea",
+    "lock": "sha256:2b4cd22cd2c031ec4d8be2c0783b7aa2cc024d1d4a502926f64da8f7c3f798b1",
+    "source": {
+      "repository": "https://github.com/elsa-workflows/elsa-foundation",
+      "revision": "02d9d48e1302bd0b5e5e4b37250c4288d2428c31"
+    },
+    "fresh": {
+      "receipt": "sha256:1005c783866788760060d449487d35d144d35537b31086498f6725bcae324103",
+      "builderVersion": "0.1.0-preview.1+2552e3e1e8f9d5e9195a181ebe9089e0dbbba78e",
+      "toolchain": {
+        "dotNetSdkVersion": "10.0.404",
+        "buildxVersion": "v0.37.2",
+        "builder": "keelchart-ifw8ockw",
+        "buildKitVersions": [
+          "v0.35.2"
+        ]
+      },
+      "targets": {
+        "server": {
+          "manifest": "sha256:25d7bfdf7f6d5ceb430876cacca03d213d46956b5b606f7f02e5f98322f4567a",
+          "config": "sha256:4c913bcf64497f5401659a3197d692aab436c744b4ee48f5b0a8337edb5d917e",
+          "archive": "sha256:2fc054afa7228c067c0934ae53557b52da21022a946c2fe20fc628bbf4bf4c56",
+          "platform": "linux/arm64",
+          "base": "sha256:32773d01e8964871a71912edc4d5c241b6dac650a7e174c36b246c155d1cbd36",
+          "context": "sha256:56b6551f2e9ec733254a7db133e04b6cf005a150e7c3369952250b60df6a32ce",
+          "inventory": "sha256:d9e8badbf53dfff7d5df066ca0f378240bd94fb72c538fe3a52b78387828d79a",
+          "count": 157
+        },
+        "studio": {
+          "manifest": "sha256:75b6470b82f265bd79efe1efb237b94ff9ba23bd0edb4c17901d0e48c2f8ac1f",
+          "config": "sha256:78f8dfe3cd82a029605feae20f7a4fc47f396c94b41bb31963e91a77719286d0",
+          "archive": "sha256:980c318a9c3d2a15f17a23c39984c5bad7697c1b341b25b09a20fa031b723d31",
+          "platform": "linux/arm64",
+          "base": "sha256:5c6f940806c91b56f78438a473e82bb6726732a26e56222f3f1c4cee682cacd4",
+          "context": "sha256:d8ba0ab87bb48fd7b0133eeeeb4541ef15edbcd7c3283139b798e3ee54f3f392",
+          "inventory": "sha256:83722b2c6e670de6288e3f5de2558931847c8f9b9f2a2c6a3807bdd13c9f4681",
+          "count": 2
+        }
+      }
+    },
+    "replay": {
+      "receipt": "sha256:869754b501a161889b46cae3cc88ff26ebec5b69331771e0bb4ee3d2908084f2",
+      "builderVersion": "0.1.0-preview.1+2552e3e1e8f9d5e9195a181ebe9089e0dbbba78e",
+      "toolchain": {
+        "dotNetSdkVersion": "10.0.404",
+        "buildxVersion": "v0.37.2",
+        "builder": "keelchart-ifw8ockw-replay",
+        "buildKitVersions": [
+          "v0.35.2"
+        ]
+      },
+      "targets": {
+        "server": {
+          "manifest": "sha256:1ce849878d74d9f1476fc51af9fb219a57edb594152d7f5dd85d63f39cb15322",
+          "config": "sha256:93de9f91dce09aeae3076ee0ec5fc7f6b21d69e0029404f802057e1c2a022752",
+          "archive": "sha256:55b6d7427597695bb07fb859b0ef7a86829abf2a179bf004ae638ff116bd90f9",
+          "platform": "linux/arm64",
+          "base": "sha256:32773d01e8964871a71912edc4d5c241b6dac650a7e174c36b246c155d1cbd36",
+          "context": "sha256:56b6551f2e9ec733254a7db133e04b6cf005a150e7c3369952250b60df6a32ce",
+          "inventory": "sha256:d9e8badbf53dfff7d5df066ca0f378240bd94fb72c538fe3a52b78387828d79a",
+          "count": 157
+        },
+        "studio": {
+          "manifest": "sha256:98930380d2777a2e3c3bb2aace3011d7fa17d41924b88535dbc087920ce276b2",
+          "config": "sha256:58e4b4b35f5c992992f4111b35526fec038f3c4fc0fed394d0a870c3a8e24ed1",
+          "archive": "sha256:31ff85174728cf20f2f46c5b58d2c41c5868f9cfbb85b76deea6a4f90c5d609b",
+          "platform": "linux/arm64",
+          "base": "sha256:5c6f940806c91b56f78438a473e82bb6726732a26e56222f3f1c4cee682cacd4",
+          "context": "sha256:d8ba0ab87bb48fd7b0133eeeeb4541ef15edbcd7c3283139b798e3ee54f3f392",
+          "inventory": "sha256:83722b2c6e670de6288e3f5de2558931847c8f9b9f2a2c6a3807bdd13c9f4681",
+          "count": 2
+        }
+      }
+    }
+  },
+  "scheduled": {
+    "plan": "sha256:feb7eda3da103164c01adfb20784538259db699339690d0ed92f3de482c3092f",
+    "recipe": "sha256:4e3e07c453676de1f85a54b95eadbefa77fd088a21057c3e018e4121f648aaea",
+    "lock": "sha256:7bb491184ce7a062301606fb4d5cec22df8c8555038b361870943a78b8db8dd7",
+    "source": {
+      "repository": "https://github.com/elsa-workflows/elsa-foundation",
+      "revision": "02d9d48e1302bd0b5e5e4b37250c4288d2428c31"
+    },
+    "fresh": {
+      "receipt": "sha256:aadcd5cd6ff2796d40ff289c085154fee30683602c3a21db3252198967def54a",
+      "builderVersion": "0.1.0-preview.1+2552e3e1e8f9d5e9195a181ebe9089e0dbbba78e",
+      "toolchain": {
+        "dotNetSdkVersion": "10.0.404",
+        "buildxVersion": "v0.37.2",
+        "builder": "keelchart-ifw8ockw",
+        "buildKitVersions": [
+          "v0.35.2"
+        ]
+      },
+      "targets": {
+        "server": {
+          "manifest": "sha256:84f71e98b6ad3c7a59f2d3a62eb000863dce04b149c6e2efc61dd47387477d61",
+          "config": "sha256:069a4a0ebe77649db528388437ab93bb86fd01a2e13993715b35d10c853fc57d",
+          "archive": "sha256:b7d491ad60673f10c766b657acec35c0d4ef46dd9d0ce8b6168b0c4f51a5ffe7",
+          "platform": "linux/arm64",
+          "base": "sha256:32773d01e8964871a71912edc4d5c241b6dac650a7e174c36b246c155d1cbd36",
+          "context": "sha256:3129cd725b0571b43ed9fcaae32256d073f27568a709e476868dff0be2ebd9bf",
+          "inventory": "sha256:3e6ddfa2353b3448bd853c64d8bc7726393cdcef59953d1e445753f66d9944cf",
+          "count": 158
+        },
+        "studio": {
+          "manifest": "sha256:75b6470b82f265bd79efe1efb237b94ff9ba23bd0edb4c17901d0e48c2f8ac1f",
+          "config": "sha256:78f8dfe3cd82a029605feae20f7a4fc47f396c94b41bb31963e91a77719286d0",
+          "archive": "sha256:c6d58b46725dede61999f1a623b8b6be19824b16db31f0bd16a3ae757bce3b94",
+          "platform": "linux/arm64",
+          "base": "sha256:5c6f940806c91b56f78438a473e82bb6726732a26e56222f3f1c4cee682cacd4",
+          "context": "sha256:d8ba0ab87bb48fd7b0133eeeeb4541ef15edbcd7c3283139b798e3ee54f3f392",
+          "inventory": "sha256:83722b2c6e670de6288e3f5de2558931847c8f9b9f2a2c6a3807bdd13c9f4681",
+          "count": 2
+        }
+      }
+    },
+    "replay": {
+      "receipt": "sha256:515ca40be28c34181a7464681da9abf1604dfe67c47c3fd78adbd6f32335bd98",
+      "builderVersion": "0.1.0-preview.1+2552e3e1e8f9d5e9195a181ebe9089e0dbbba78e",
+      "toolchain": {
+        "dotNetSdkVersion": "10.0.404",
+        "buildxVersion": "v0.37.2",
+        "builder": "keelchart-ifw8ockw-replay",
+        "buildKitVersions": [
+          "v0.35.2"
+        ]
+      },
+      "targets": {
+        "server": {
+          "manifest": "sha256:af5a30e54d385377fadb007620e89f820b705740f1941b15df2bc2ff7fa732fc",
+          "config": "sha256:ebbe10962733890891cdfc86dac0eebbca27fdbab106e010d603fe1ce86cb745",
+          "archive": "sha256:d74c328758242dcb2e40bd23bea443569dde48048a9a61eff957561c739b1e57",
+          "platform": "linux/arm64",
+          "base": "sha256:32773d01e8964871a71912edc4d5c241b6dac650a7e174c36b246c155d1cbd36",
+          "context": "sha256:3129cd725b0571b43ed9fcaae32256d073f27568a709e476868dff0be2ebd9bf",
+          "inventory": "sha256:3e6ddfa2353b3448bd853c64d8bc7726393cdcef59953d1e445753f66d9944cf",
+          "count": 158
+        },
+        "studio": {
+          "manifest": "sha256:98930380d2777a2e3c3bb2aace3011d7fa17d41924b88535dbc087920ce276b2",
+          "config": "sha256:58e4b4b35f5c992992f4111b35526fec038f3c4fc0fed394d0a870c3a8e24ed1",
+          "archive": "sha256:b0e8ccc5e20b2ae953ed91e04466441ef121f90d187602a133ec318d88801d7e",
+          "platform": "linux/arm64",
+          "base": "sha256:5c6f940806c91b56f78438a473e82bb6726732a26e56222f3f1c4cee682cacd4",
+          "context": "sha256:d8ba0ab87bb48fd7b0133eeeeb4541ef15edbcd7c3283139b798e3ee54f3f392",
+          "inventory": "sha256:83722b2c6e670de6288e3f5de2558931847c8f9b9f2a2c6a3807bdd13c9f4681",
+          "count": 2
+        }
+      }
+    }
+  }
+}

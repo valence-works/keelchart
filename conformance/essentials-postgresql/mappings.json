@@ -1,0 +1,37 @@
+{
+  "id": "trial.elsa/essentials-decisions-postgresql",
+  "revision": "1",
+  "catalogId": "example/approvals",
+  "catalogRevision": "1",
+  "presetId": "trial.elsa/essentials",
+  "presetRevision": "78cce14b60913142e613985a5e17a247830f6f5438cee9f7921b9aaad525944f",
+  "rules": [
+    {
+      "contribution": "example/decisions",
+      "target": "server",
+      "host": "elsa/essentials",
+      "packages": [],
+      "features": ["ActorDecisionsWorkflows", "DecisionsEntityFrameworkCore"],
+      "settings": [],
+      "assets": [],
+      "slots": [{ "slot": "store", "feature": "DecisionsEntityFrameworkCore", "provider": "postgresql" }]
+    },
+    {
+      "contribution": "example/workflows",
+      "target": "server",
+      "host": "elsa/essentials",
+      "packages": [],
+      "features": [
+        "ActivitiesDesignEntityFrameworkCore",
+        "WorkflowsDesignEntityFrameworkCore",
+        "WorkflowsPublishingEntityFrameworkCore",
+        "WorkflowsRuntimeArtifactsEntityFrameworkCorePersistence",
+        "WorkflowsRuntimeTestScopeEntityFrameworkCorePersistence",
+        "WorkflowsRuntimeKernelHosting"
+      ],
+      "settings": [],
+      "assets": [],
+      "slots": [{ "slot": "store", "feature": "WorkflowsDesignEntityFrameworkCore", "provider": "postgresql" }]
+    }
+  ]
+}

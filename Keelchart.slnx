@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Keelchart.Cli/Keelchart.Cli.csproj" />
+    <Project Path="src/Keelchart/Keelchart.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,29 @@
+{
+  "schema": "keelchart/pilot-1",
+  "catalog": {
+    "id": "example.scheduling",
+    "revision": "1.0.0",
+    "sha256": "a98c1631ec10a755f8df076dc7eb0d52fbc00753f43d039561bec0877faf89ca"
+  },
+  "preset": {
+    "id": "pilot.elsa/core",
+    "revision": "02d9d48e1302bd0b5e5e4b37250c4288d2428c31",
+    "sha256": "b9e601e22d61f91771cc43726aeca9e40e9072a075801cab4dcbaced6f64e942"
+  },
+  "mappings": {
+    "id": "pilot.elsa/core-scheduling",
+    "revision": "1",
+    "sha256": "aafbf39ab88ad5c2ae15acbd3bc289c463a2aae7bfb379110513a2b176406341"
+  },
+  "inventory": {
+    "id": "pilot.elsa/manifests",
+    "revision": "02d9d48e1302bd0b5e5e4b37250c4288d2428c31",
+    "sha256": "e45de4b79af8d6829c338771fd3ced47fbfb957f7867659f5264945a701a18a0"
+  },
+  "capabilities": [
+    "example.scheduling/run-on-schedule"
+  ],
+  "remove": [],
+  "settings": [],
+  "enable": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "example/host-postgresql",
+  "revision": "1",
+  "catalogId": "example/approvals",
+  "catalogRevision": "1",
+  "presetId": "example/host",
+  "presetRevision": "1",
+  "rules": [
+    {
+      "contribution": "example/decisions",
+      "target": "server",
+      "host": "example/runtime",
+      "packages": [],
+      "features": ["DecisionEvaluation"],
+      "settings": [],
+      "assets": [],
+      "slots": [{ "slot": "store", "feature": "DecisionStore", "provider": "postgresql" }]
+    },
+    {
+      "contribution": "example/workflows",
+      "target": "server",
+      "host": "example/runtime",
+      "packages": [],
+      "features": ["WorkflowStore"],
+      "settings": [],
+      "assets": [],
+      "slots": [{ "slot": "store", "feature": "WorkflowStore", "provider": "postgresql" }]
+    }
+  ]
+}

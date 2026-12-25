@@ -1,0 +1,15 @@
+{
+  "id": "example/host",
+  "revision": "1",
+  "targets": [{
+    "id": "server",
+    "host": "example/runtime",
+    "platform": "linux/arm64",
+    "baseImage": "synthetic-base",
+    "contextSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "packageSource": "synthetic-feed",
+    "packages": [],
+    "enabled": [],
+    "disabled": []
+  }]
+}

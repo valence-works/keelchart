@@ -1,0 +1,22 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  conformance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9
+        with:
+          dotnet-version: 10.0.404
+      - run: dotnet build Keelchart.slnx -c Release
+      - run: python3 -B conformance/core-scheduling/verify.py
+      - run: python3 -B conformance/core-scheduling/test_planner.py
+      - run: python3 -B conformance/shared-persistence/test_requirements.py

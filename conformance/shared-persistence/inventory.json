@@ -1,0 +1,13 @@
+{
+  "id": "example/host-inventory",
+  "revision": "1",
+  "hosts": [{
+    "id": "example/runtime",
+    "available": [],
+    "features": [
+      { "id": "DecisionEvaluation", "manifestId": null, "packageId": null, "requires": ["DecisionStore"], "publicBooleanSettings": ["RetainDetailedTestHistory"] },
+      { "id": "DecisionStore", "manifestId": null, "packageId": null, "requires": [], "publicBooleanSettings": [] },
+      { "id": "WorkflowStore", "manifestId": null, "packageId": null, "requires": [], "publicBooleanSettings": [] }
+    ]
+  }]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "pilot.elsa/core-scheduling",
+  "revision": "1",
+  "catalogId": "example.scheduling",
+  "catalogRevision": "1.0.0",
+  "presetId": "pilot.elsa/core",
+  "presetRevision": "02d9d48e1302bd0b5e5e4b37250c4288d2428c31",
+  "rules": [
+    {
+      "contribution": "example.scheduling/recurring-starts",
+      "target": "server",
+      "host": "pilot.elsa/core-server",
+      "packages": [
+        {
+          "id": "Elsa.Activities.Scheduling",
+          "version": "4.0.33-preview",
+          "sha512": "dalsNLeBAF3wFvAXxkMxAhYzk9GEsmXCfJSxLOnkgRjbg+IeTtkn+s92AJAmryE68smpYB+84lUexJL19ii9gQ=="
+        }
+      ],
+      "features": ["StandaloneTriggersApi", "StandaloneScheduleTriggerAuthoring", "PreparedStandaloneScheduleTriggers"],
+      "settings": [
+        { "feature": "WorkflowsRuntimeKernelOptionalHttpHosting", "name": "PreparedStandaloneStarts", "value": true }
+      ],
+      "assets": []
+    },
+    {
+      "contribution": "example.scheduling/timer-activity",
+      "target": "server",
+      "host": "pilot.elsa/core-server",
+      "packages": [
+        {
+          "id": "Elsa.Activities.Scheduling",
+          "version": "4.0.33-preview",
+          "sha512": "dalsNLeBAF3wFvAXxkMxAhYzk9GEsmXCfJSxLOnkgRjbg+IeTtkn+s92AJAmryE68smpYB+84lUexJL19ii9gQ=="
+        }
+      ],
+      "features": ["KernelActivitiesScheduling"],
+      "settings": [],
+      "assets": [
+        {
+          "packageId": "Elsa.Activities.Scheduling",
+          "entry": "lib/net10.0/Elsa.Activities.Scheduling.dll",
+          "destination": "app/profile-activities/Elsa.Activities.Scheduling.dll",
+          "sha256": "7f0186101477fd1b3d1ee7c1d72afa920f2386bef828d6fca75a11d4ecb1b26a"
+        }
+      ]
+    }
+  ]
+}
