@@ -78,6 +78,7 @@ public static partial class KeelchartPlanner
         Dictionary<(string Target, string Consumer, string Slot), string> edits)
     {
         var requirements = new List<Requirement>();
+        var bound = new HashSet<(string Target, string Feature)>();
         var byConsumer = rules.Rules.ToLookup(r => r.Contribution);
         var consumers = Index(declarations.Contributions, c => c.Id);
         foreach (var id in composition.Contributions)
@@ -109,6 +110,7 @@ public static partial class KeelchartPlanner
                             $"'{id}/{slot.Id}' requires {slot.Type}, {mapping.Provider}, {slot.Role}.");
                     requirements.Add(new(target.Id, id, slot.Id, slot.Category, slot.Type, mapping.Provider,
                         slot.Role, name, assigned ? "explicit" : "default"));
+                    bound.Add((target.Id, mapping.Feature));
                 }
             }
             if (enrolled.Count != slots.Count)
@@ -116,10 +118,41 @@ public static partial class KeelchartPlanner
         }
         if (edits.Count != 0)
             throw new PlanException("unknown-override", "An override targets an inactive or unknown slot.");
+
+        RequireBoundStores(composition, consumers, rules, bound);
         if (requirements.Count == 0)
             throw new PlanException("empty-requirements", "Select at least one mapped connection requirement.");
 
         return requirements.ToArray();
+    }
+
+    // A preset, a direct feature choice or a native dependency can activate a store that no selected mapping binds.
+    private static void RequireBoundStores(CompositionPlan composition, Dictionary<string, Contribution> consumers,
+        Mappings rules, HashSet<(string Target, string Feature)> bound)
+    {
+        foreach (var group in rules.Rules.GroupBy(r => r.Contribution))
+        {
+            var mapped = group.SelectMany(r => r.Slots ?? []).Select(m => m.Slot).ToHashSet(StringComparer.Ordinal);
+            if (consumers.TryGetValue(group.Key, out var consumer) && (consumer.Slots ?? []).Any(s => !mapped.Contains(s.Id)))
+                throw new PlanException("missing-slot-mapping", $"Missing host mapping for a slot on '{group.Key}'.");
+        }
+
+        foreach (var target in composition.Targets)
+        {
+            // Match the host as well as the target, so a store on a second target of that host is not missed.
+            var stores = rules.Rules.Where(r => r.Host == target.Host || r.Target == target.Id)
+                .OrderBy(r => r.Target != target.Id).ThenBy(r => r.Contribution, StringComparer.Ordinal)
+                .SelectMany(r => (r.Slots ?? []).Select(m => (Rule: r, m.Feature)));
+            foreach (var (rule, feature) in stores)
+            {
+                if (bound.Contains((target.Id, feature)) || !target.Closure.Any(f => f.Id == feature)) continue;
+                var fix = rule.Target == target.Id
+                    ? $"Select a capability that includes {rule.Contribution}"
+                    : $"Map {rule.Contribution} to '{target.Id}'";
+                throw new PlanException("unbound-participant",
+                    $"'{feature}' is active on '{target.Id}' without a connection. {fix}, or remove the feature that activates it.");
+            }
+        }
     }
 
     public static RequirementsManifest Manifest(RequirementsReview review, ReadOnlySpan<byte> evidence)
