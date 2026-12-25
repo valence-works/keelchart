@@ -28,13 +28,15 @@ The [shared persistence example](conformance/shared-persistence/README.md) model
 
 ## Install as a tool
 
-No version is published yet. Pack the tool from a clone and install it from that folder.
+Install the preview from the public Rivetline feed.
 
 ```sh
-dotnet pack src/Keelchart.Cli -c Release -o artifacts
-dotnet tool install ValenceWorks.Keelchart.Cli --prerelease --tool-path .tools --source "$PWD/artifacts"
+dotnet tool install ValenceWorks.Keelchart.Cli --version 0.1.0-preview.1 --tool-path .tools \
+  --add-source https://f.feedz.io/valence-works/rivetline/nuget/index.json
 .tools/keelchart requirements conformance/shared-persistence/application.json
 ```
+
+To try your own changes, pack the tool with `dotnet pack src/Keelchart.Cli -c Release -o artifacts` and install it with `--add-source "$PWD/artifacts"`. Give the project a new version first.
 
 ## Verify a change
 
@@ -48,6 +50,6 @@ python3 -B conformance/shared-persistence/test_requirements.py
 
 ## Status and license
 
-This public preview started from the Keelchart implementation and conformance fixtures in the ACS working tree at `50a83ea677c8bed477feb7ed907128d5aabf9824`. The wire formats are experimental. The archived results describe specific prior runs. No packages or images are published by these checks.
+This public preview started from the Keelchart implementation and conformance fixtures in the ACS working tree at `50a83ea677c8bed477feb7ed907128d5aabf9824`. The wire formats are experimental. The archived results describe specific prior runs. These checks publish no packages or images.
 
 [MIT license](LICENSE) © 2026 Valence Works.
